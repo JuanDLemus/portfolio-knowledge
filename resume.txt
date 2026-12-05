@@ -2,6 +2,8 @@ Juan Diego Lemus Rey
 Mechanical & Computer Engineering Student
 Location: Chía, Cundinamarca, Colombia
 
+Mechanical and Computer Engineering student with experience developing technology for real-world use, from AI-enabled IoT automation to digital systems for health, mobility and inclusive education.
+
 Experience
 Research Assistant | Universidad de La Sabana - Automation & Control Lab (CAPSAB) | Oct 2025–Present
 Full-Stack Software Engineer | Loke GmbH & Private Engineering Clients | Jan 2022–Present
@@ -11,17 +13,87 @@ Electronics Laboratory Monitor | Universidad de La Sabana | Jul 2024–Jun 2025
 Leadership & technical community
 Chair & Co-President | IEEE Aerospace and Electronic Systems Society (AESS) Chapter | 2024–Present
 School Robotics Team Member — NRG / SKYLAB | Neil Armstrong School · FIRST LEGO League Colombia | 2014–2019
+Member of Neil Armstrong School Robotics Group (NRG) / SKYLAB, which competed internationally through FIRST LEGO League Colombia.
 Volunteer English Teacher | I.E. Puente Amarillo | Apr 2018–Nov 2019
 
 Education
 B.Sc. Mechanical Engineering | Universidad de La Sabana | 2021–2027 (expected)
+Emphasis in Industrial Robotics.
 B.Sc. Computer Systems Engineering | Universidad de La Sabana | 2021–2027 (expected)
+Emphasis in Internet of Things (IoT), with an interest in AIoT.
 Bilingual High School (Cambridge + IB) | Neil Armstrong School | 2017–2020
+Bilingual studies through the Cambridge and International Baccalaureate programs.
 German language courses | Universidad Santo Tomás, Villavicencio | 2017–2020
+German courses taken alongside high school.
+
+Selected projects
+MESBOT: Autonomous Educational Robotics Platform | 2026
+Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)
+ICOS: Bioacoustic Microalgae Photobioreactor | 2026
+Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)
+Clinical ICU Predictive Modeling with Deep Learning & Transformers | 2026
+ICU risk prediction research using MIMIC-IV and eICU-CRD. Paper submitted.
+Championship Electric Vehicle: 1st-Place Custom E-Scooter | 2025
+1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)
+Supersonic De Laval Rocket Nozzle & Combustion Chamber | 2025
+Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion
+Counter-Flow Heat Exchanger & Evaporative Cooler | 2025
+LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench
+Shell Eco-Marathon Brazil 2025 (4th Place EV) | 2025
+Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC
+Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA | 2025
+Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA
+AIoT Autonomous Closed-Loop Greenhouse & Digital Twin | 2024
+LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant
+AAC Assistive Communication Platform & AIDUA Policy | 2024
+Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement
+
+Skills
+Python
+C / C++
+Autodesk Fusion 360 / CAD
+Siemens S7 & Festo PLCs (LAD/FBD/ST)
+ESP32 / ARM / AVR Microcontrollers
+Industrial Protocols (CAN, SPI, I2C, RS-485, LoRa)
+MATLAB & Simulink
+ANSYS Fluent CFD & Thermal
+Altair Inspire (Motion & Topology)
+KiCad & Custom PCB Prototyping
+Universal Robots UR5 & Industrial Cells
+WinCC SCADA & Digital Twins
+CNC Machining, Lathe & MIG/TIG Welding
+React / TypeScript / Node.js
+Edge AI / TinyML & ICU Transformers
+Firebase & Google Cloud DevOps
+
+Languages
+Spanish (Native)
+English (C1 Fluent / IB Bilingual)
+German (A2 Technical)
+
+Credentials
+Claude Code in action | Claude Academy | https://academy.claude.com/verify/8b3e0b44e8b72484b15e7e2b3bfd28fd
+Model Context Protocol: Advanced topics | Claude Academy | https://academy.claude.com/verify/ed59fa8fe31bea18b8226e676a47c1b7
+Introduction to Model Context Protocol | Claude Academy | https://academy.claude.com/verify/ae4dc3781842a93c9a01c793b429053d
+Linux Unhatched | Cisco · NDG | https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd
+Introduction to IoT | Cisco | https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/
+Lean Manufacturing Foundations | Kaizen Institute Colombia
+Networking Essentials | Cisco | https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188
+Introduction to Packet Tracer | Cisco | https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660
+Jetpack Compose | Build | Google Developer Program | https://me.developers.google.com/badges/events/io/2022/android/3-build?u=juandlemusr
+Gemini Agent Ready | Google Developer Program | https://me.developers.google.com/badges/community/gear?u=juandlemusr
+Android Studio User | Google Developer Program | https://me.developers.google.com/badges/activity/android/install-android-studio?u=juandlemusr
+Cloud Shell in Cloud documentation | Google Developer Program | https://me.developers.google.com/badges/activity/cloud/activate-cloud-shell?u=juandlemusr
+Android SDK Platform Tools | Google Developer Program | https://me.developers.google.com/badges/activity/android/sdk-platform-tools?u=juandlemusr
+Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
+I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
+Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
 
 Juan Diego Lemus Rey
 Estudiante de Ingeniería Mecánica e Informática
 Ubicación: Chía, Cundinamarca, Colombia
+
+Estudiante de Ingeniería Mecánica e Informática con experiencia en el desarrollo de soluciones tecnológicas reales: desde automatización IoT con IA hasta sistemas digitales para salud, movilidad y educación inclusiva.
 
 Experiencia
 Asistente de Investigación | Universidad de La Sabana - Automation & Control Lab (CAPSAB) | oct de 2025–Actualidad
@@ -32,10 +104,79 @@ Monitor de Laboratorio de Electrónica | Universidad de La Sabana | jul de 2024�
 Liderazgo y comunidad técnica
 Presidente del capítulo | IEEE Aerospace and Electronic Systems Society (AESS) Chapter | 2024–Actualidad
 Integrante del equipo escolar de robótica — NRG / SKYLAB | Neil Armstrong School · FIRST LEGO League Colombia | 2014–2019
+Integré Neil Armstrong School Robotics Group (NRG) / SKYLAB, equipo que compitió a nivel internacional en FIRST LEGO League Colombia.
 Profesor Voluntario de Inglés | I.E. Puente Amarillo | abr de 2018–nov de 2019
 
 Educación
 Pregrado en Ingeniería Mecánica | Universidad de La Sabana | 2021–2027 (previsto)
+Énfasis en Robótica Industrial.
 Pregrado en Ingeniería Informática | Universidad de La Sabana | 2021–2027 (previsto)
+Énfasis en Internet de las Cosas (IoT), con interés en AIoT.
 Bachillerato bilingüe (Cambridge + IB) | Neil Armstrong School | 2017–2020
+Formación bilingüe en los programas Cambridge e International Baccalaureate.
 Cursos de alemán | Universidad Santo Tomás, Villavicencio | 2017–2020
+Cursos de alemán que tomé mientras estudiaba bachillerato.
+
+Proyectos seleccionados
+MESBOT: Autonomous Educational Robotics Platform | 2026
+Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)
+ICOS: Bioacoustic Microalgae Photobioreactor | 2026
+Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)
+Clinical ICU Predictive Modeling with Deep Learning & Transformers | 2026
+Investigación sobre predicción de riesgo en UCI con MIMIC-IV y eICU-CRD. Artículo enviado.
+Championship Electric Vehicle: 1st-Place Custom E-Scooter | 2025
+Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)
+Supersonic De Laval Rocket Nozzle & Combustion Chamber | 2025
+Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent
+Counter-Flow Heat Exchanger & Evaporative Cooler | 2025
+Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas
+Shell Eco-Marathon Brazil 2025 (4th Place EV) | 2025
+Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC
+Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA | 2025
+Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC
+AIoT Autonomous Closed-Loop Greenhouse & Digital Twin | 2024
+Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG
+AAC Assistive Communication Platform & AIDUA Policy | 2024
+Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia
+
+Competencias
+Python
+C / C++
+Autodesk Fusion 360 / CAD
+Siemens S7 & Festo PLCs (LAD/FBD/ST)
+ESP32 / ARM / AVR Microcontrollers
+Industrial Protocols (CAN, SPI, I2C, RS-485, LoRa)
+MATLAB & Simulink
+ANSYS Fluent CFD & Thermal
+Altair Inspire (Motion & Topology)
+KiCad & Custom PCB Prototyping
+Universal Robots UR5 & Industrial Cells
+WinCC SCADA & Digital Twins
+CNC Machining, Lathe & MIG/TIG Welding
+React / TypeScript / Node.js
+Edge AI / TinyML & ICU Transformers
+Firebase & Google Cloud DevOps
+
+Idiomas
+Spanish (Native)
+English (C1 Fluent / IB Bilingual)
+German (A2 Technical)
+
+Credenciales
+Claude Code in action | Claude Academy | https://academy.claude.com/verify/8b3e0b44e8b72484b15e7e2b3bfd28fd
+Model Context Protocol: Advanced topics | Claude Academy | https://academy.claude.com/verify/ed59fa8fe31bea18b8226e676a47c1b7
+Introduction to Model Context Protocol | Claude Academy | https://academy.claude.com/verify/ae4dc3781842a93c9a01c793b429053d
+Linux Unhatched | Cisco · NDG | https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd
+Introduction to IoT | Cisco | https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/
+Lean Manufacturing Foundations | Kaizen Institute Colombia
+Networking Essentials | Cisco | https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188
+Introduction to Packet Tracer | Cisco | https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660
+Jetpack Compose | Build | Google Developer Program | https://me.developers.google.com/badges/events/io/2022/android/3-build?u=juandlemusr
+Gemini Agent Ready | Google Developer Program | https://me.developers.google.com/badges/community/gear?u=juandlemusr
+Android Studio User | Google Developer Program | https://me.developers.google.com/badges/activity/android/install-android-studio?u=juandlemusr
+Cloud Shell in Cloud documentation | Google Developer Program | https://me.developers.google.com/badges/activity/cloud/activate-cloud-shell?u=juandlemusr
+Android SDK Platform Tools | Google Developer Program | https://me.developers.google.com/badges/activity/android/sdk-platform-tools?u=juandlemusr
+Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
+I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
+Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
+
