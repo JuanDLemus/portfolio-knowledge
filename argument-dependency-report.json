@@ -1,36 +1,14 @@
 {
-  "generatedAt": "2026-12-05T17:21:38.931Z",
+  "generatedAt": "2026-12-05T18:13:46.417Z",
   "source": "https://portfolio-juanlemus.vercel.app/api/portfolio",
   "liveSource": {
     "type": "public-firestore",
     "hash": "dbefdfecf47da91731e78f3142e2efeeda954e82565c20d0afe215f5ba307507",
-    "retrievedAt": "2026-12-05T17:21:38.930Z",
+    "retrievedAt": "2026-12-05T18:13:46.417Z",
     "documentUpdateTime": "2026-12-05T15:29:39.035276Z",
-    "changedProjectIds": [
-      "proj-mesbot",
-      "proj-icos",
-      "proj-lisbon-ai",
-      "proj-escooter-champion",
-      "proj-rocket-nozzle",
-      "proj-heat-exchanger",
-      "proj-shell-eco",
-      "proj-ur5-scada",
-      "proj-greenhouse-iot",
-      "proj-aac-aidua"
-    ]
+    "changedProjectIds": []
   },
-  "changedProjectIds": [
-    "proj-mesbot",
-    "proj-icos",
-    "proj-lisbon-ai",
-    "proj-escooter-champion",
-    "proj-rocket-nozzle",
-    "proj-heat-exchanger",
-    "proj-shell-eco",
-    "proj-ur5-scada",
-    "proj-greenhouse-iot",
-    "proj-aac-aidua"
-  ],
+  "changedProjectIds": [],
   "argumentsRequiringReview": [
     {
       "id": "A01",
@@ -394,3 +372,4 @@
     "argumentsRequiringReview": 50
   }
 }
+
