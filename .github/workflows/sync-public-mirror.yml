@@ -9,6 +9,7 @@ on:
     paths:
       - 'scripts/export-public-knowledge-mirror.mjs'
       - 'portfolio-overrides.json'
+      - 'credentials.json'
       - '.github/workflows/sync-public-mirror.yml'
 
 permissions:
