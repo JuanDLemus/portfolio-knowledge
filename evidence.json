@@ -218,186 +218,6 @@
       ]
     },
     {
-      "id": "proj-mesbot",
-      "collection": "projects",
-      "contentHash": "c23a58a5c5ed947eb349be0a3b5f79cf27c169613eb1bcb5f57694179b1dcd57",
-      "title": "MESBOT: Autonomous Educational Robotics Platform",
-      "titleEs": "MESBOT: Autonomous Educational Robotics Platform",
-      "engagementType": "robotics",
-      "year": 2026,
-      "projectStatus": "active",
-      "details": {
-        "en": "Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)",
-        "es": "Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-icos",
-      "collection": "projects",
-      "contentHash": "f6a2196bd40a8b5db20ac01f4b6fd2c65d75d639af1bed5985f6dc7e6a9a58d9",
-      "title": "ICOS: Bioacoustic Microalgae Photobioreactor",
-      "titleEs": "ICOS: Bioacoustic Microalgae Photobioreactor",
-      "engagementType": "research",
-      "year": 2026,
-      "projectStatus": "active",
-      "details": {
-        "en": "Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)",
-        "es": "Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-lisbon-ai",
-      "collection": "projects",
-      "contentHash": "dcf998faf27706aa02a4e4cf29828dc19e2fe3b443ab28e444b3a93e003a47de",
-      "title": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
-      "titleEs": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
-      "engagementType": "software",
-      "year": 2026,
-      "projectStatus": "completed",
-      "details": {
-        "en": "European Society of Intensive Care Medicine Congress · Lisbon 2026",
-        "es": "Congreso de la European Society of Intensive Care Medicine · Lisboa 2026"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-escooter-champion",
-      "collection": "projects",
-      "contentHash": "b7ddbfa4eb489eba4cb32689c410a019d996ca39eaca7c7e6649dc98dff673a9",
-      "title": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
-      "titleEs": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
-      "engagementType": "mechanical",
-      "year": 2025,
-      "projectStatus": "completed",
-      "details": {
-        "en": "1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)",
-        "es": "Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-rocket-nozzle",
-      "collection": "projects",
-      "contentHash": "0abaa558f0d9a00245e3af3f091ac6fb9a3aae287ba45f8995447401cb5319d4",
-      "title": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
-      "titleEs": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
-      "engagementType": "mechanical",
-      "year": 2025,
-      "projectStatus": "completed",
-      "details": {
-        "en": "Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion",
-        "es": "Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-heat-exchanger",
-      "collection": "projects",
-      "contentHash": "2d7bdba821bb41bf73de6cfe273a5012ef9e31eb6eccdaf3c573788ffbbf00a6",
-      "title": "Counter-Flow Heat Exchanger & Evaporative Cooler",
-      "titleEs": "Counter-Flow Heat Exchanger & Evaporative Cooler",
-      "engagementType": "mechanical",
-      "year": 2025,
-      "projectStatus": "completed",
-      "details": {
-        "en": "LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench",
-        "es": "Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-shell-eco",
-      "collection": "projects",
-      "contentHash": "ff3131fe8ad8a66a2a3bf82170f34214e78a4a6a92885936df7d2fd2485466ec",
-      "title": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
-      "titleEs": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
-      "engagementType": "mechanical",
-      "year": 2025,
-      "projectStatus": "completed",
-      "details": {
-        "en": "Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC",
-        "es": "Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-ur5-scada",
-      "collection": "projects",
-      "contentHash": "038acce4b8d9ccf74ffc0a0577e352bda3c03284830fbec576eda5979e2a442c",
-      "title": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
-      "titleEs": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
-      "engagementType": "automation",
-      "year": 2025,
-      "projectStatus": "completed",
-      "details": {
-        "en": "Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA",
-        "es": "Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-greenhouse-iot",
-      "collection": "projects",
-      "contentHash": "48d0a0fbd794fe0a606d9df5e3704b4fe92a4f1d4792aeae013560987017b51a",
-      "title": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
-      "titleEs": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
-      "engagementType": "iot",
-      "year": 2024,
-      "projectStatus": "active",
-      "details": {
-        "en": "LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant",
-        "es": "Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
-      "id": "proj-aac-aidua",
-      "collection": "projects",
-      "contentHash": "60b341f9e6c0ee109be3e1dc7334a3ea4d1cf38b1ece3a1eec734381a78eafe9",
-      "title": "AAC Assistive Communication Platform & AIDUA Policy",
-      "titleEs": "AAC Assistive Communication Platform & AIDUA Policy",
-      "engagementType": "software",
-      "year": 2024,
-      "projectStatus": "completed",
-      "details": {
-        "en": "Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement",
-        "es": "Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia"
-      },
-      "verificationStatus": "portfolio-reported",
-      "sources": [
-        "https://portfolio-juanlemus.vercel.app/#projects"
-      ]
-    },
-    {
       "id": "cert-claude-code",
       "collection": "certifications",
       "contentHash": "e136542c0d14e141c63b4f3a6a8bbc93d99d3e54b5b3322e566a402781d80ee6",
@@ -627,6 +447,206 @@
         "https://portfolio-juanlemus.vercel.app/#credentials",
         "https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr"
       ]
+    },
+    {
+      "id": "proj-mesbot",
+      "collection": "projects",
+      "contentHash": "7fcc3bf90a90969897d07ff19fb46a308794e72f2b2db9b48db2f63255f38367",
+      "title": "MESBOT: Autonomous Educational Robotics Platform",
+      "titleEs": "MESBOT: Plataforma Robótica Móvil Educativa Autónoma",
+      "engagementType": "robotics",
+      "year": 2026,
+      "projectStatus": "active",
+      "details": {
+        "en": "Flagship research project at CAPSAB Automation & Control Lab. Engineered an educational autonomous mobile robot from ground up using custom microcontrollers. Features self-hosted Wi-Fi access point and local web server streaming real-time bidirectional telemetry over WebSockets directly to browser dashboards with zero external internet dependencies.",
+        "es": "Proyecto insignia de investigación en el Laboratorio CAPSAB. Plataforma robótica autónoma desarrollada con microcontroladores dedicados, punto de acceso Wi-Fi propio y servidor web local con WebSockets bidireccionales en tiempo real sin requerir internet."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-mesbot"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-icos",
+      "collection": "projects",
+      "contentHash": "11cba0fe94ea8c8e1d89a4ccc121ca51d2b84d351141160113bc7f4c7543ef5d",
+      "title": "ICOS: Bioacoustic Microalgae Photobioreactor",
+      "titleEs": "ICOS: Estimulación Bioacústica en Fotobiorreactores de Microalgas",
+      "engagementType": "research",
+      "year": 2026,
+      "projectStatus": "active",
+      "details": {
+        "en": "CAPSAB research paper in preparation. Designed an acoustic frequency excitation and fluid transduction system for optimizing microalgae growth. Features underwater hydrophones for sound capture and high-output surface vibration exciters for fluid acoustic stimulation, integrated with precision sensor logging.",
+        "es": "Investigación en CAPSAB en preparación para publicación. Sistema de transducción e inducción acústica para optimizar el crecimiento de microalgas mediante hidrófonos sumergibles y excitadores mecánicos de superficie."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-icos"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-lisbon-ai",
+      "collection": "projects",
+      "contentHash": "819a26980b4be9ffc0026330afe03bd76b0347a401be54be14a7819c858c5dc3",
+      "title": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
+      "titleEs": "Modelado Predictivo de UCI con Deep Learning y Transformers",
+      "engagementType": "software",
+      "year": 2026,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Interdisciplinary medical AI research co-authored with medical doctor sister. Trained deep learning and transformer architectures on massive real-world intensive care datasets (MIMIC-IV and eICU-CRD) to predict critical ICU clinical risk, deterioration, and mortality. Presented at an international biomedical congress in Lisbon, Portugal; research paper submitted for peer-reviewed publication.",
+        "es": "Investigación interdisciplinaria de IA médica en coautoría con su hermana médica. Modelos de deep learning y transformers entrenados con las cohortes clínicas MIMIC-IV y eICU-CRD para predicción de riesgo y mortalidad en UCI. Presentado en congreso biomédico en Lisboa, Portugal."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-lisbon-ai"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-escooter-champion",
+      "collection": "projects",
+      "contentHash": "f996ffeaa1d3de82584837f04d66b945482e93310e87408c781639cb7033973d",
+      "title": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
+      "titleEs": "Vehículo Eléctrico de Competición: Campeón 1er Puesto",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Won 1st Place by a wide margin in the Universidad de La Sabana EV Grand Prix. Designed and welded custom structural steel and aluminum chassis with 3D-printed aerodynamic handlebars. Engineered an ultralow-cost (<$10) integrated cockpit docking a smartphone via NFC digital key ignition, using the phone display as a real-time Bluetooth HUD speedometer and telemetry dashboard.",
+        "es": "Ganador absoluto del 1er Lugar en el Gran Premio de Vehículos Eléctricos de Unisabana. Chasis soldado en acero y aluminio, motor BLDC de 300W (límite 35 km/h) y cockpit con llave digital NFC y tablero velocímetro HUD en smartphone por menos de $10."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-escooter-champion"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-rocket-nozzle",
+      "collection": "projects",
+      "contentHash": "b582c14f8717f13c9efc318ca975bc9c7513d4341be0f38b3aec0f3183f97ecf",
+      "title": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
+      "titleEs": "Tobera Supersónica De Laval y Cámara de Combustión",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Aerospace propulsion project. Derived analytical geometry of a convergent-divergent supersonic De Laval nozzle using isentropic compressible gas dynamics and chamber pressure models for solid candy propellant. Validated design through MATLAB thermodynamic state equations and supersonic expansion CFD simulations in ANSYS Fluent.",
+        "es": "Diseño analítico de tobera supersónica De Laval y cámara de combustión para propelente sólido. Modelado termodinámico en MATLAB y validación de expansión de gases con CFD en ANSYS Fluent."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-rocket-nozzle"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-heat-exchanger",
+      "collection": "projects",
+      "contentHash": "bb94166cd766ca953152dccc6e6baf1afbed82363419dca2e9598deba7dea2f7",
+      "title": "Counter-Flow Heat Exchanger & Evaporative Cooler",
+      "titleEs": "Intercambiador de Calor Contracorriente y Enfriador Evaporativo",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Thermal-fluid energy system. Analytical sizing of concentric counter-flow heat exchangers using Log Mean Temperature Difference (LMTD) and Number of Transfer Units (NTU) effectiveness methods. Formulated psychrometric wet-bulb depression cooling models and validated performance on physical test benches instrumented with thermocouple arrays.",
+        "es": "Diseño y optimización de intercambiadores de calor a contracorriente con métodos LMTD y NTU, análisis psicrométrico para enfriamiento evaporativo eficiente y validación experimental en banco de pruebas con sensores."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-heat-exchanger"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-shell-eco",
+      "collection": "projects",
+      "contentHash": "483b94d841dfa2ab9f159cbe8aabde7d11f354e4e4ce4091b87e94f589262234",
+      "title": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
+      "titleEs": "Shell Eco-Marathon Brasil 2025 (4to Puesto EV)",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Achieved 4th place at Shell Eco-Marathon Americas in Brazil (2025) with the Sabana Herons EV racing team. Engineered embedded microcontrollers, electrical safety interlocks, motor controller calibration, and precision CNC components.",
+        "es": "4to puesto en Shell Eco-Marathon Brasil 2025 con Sabana Herons. Responsable de integración de microcontroladores, acople eléctrico, calibración de telemetría y manufactura CNC."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-shell-eco"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-ur5-scada",
+      "collection": "projects",
+      "contentHash": "29268da982e415cd0d2ba8cd9dd42bc08d0d654c86d63a52b03b7b2d5d80fb1e",
+      "title": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
+      "titleEs": "Celda de Automatización: Robótica UR5 y SCADA Siemens S7",
+      "engagementType": "automation",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Programmed and deployed automated industrial work cells featuring a Universal Robots UR5 6-DOF manipulator executing precision pick-and-place and 2D vector trajectory drawing. Integrated with Siemens S7-300 / S7-1200 PLCs programmed in LAD/FBD/Structured Text and WinCC SCADA interfaces.",
+        "es": "Celda industrial con brazo robótico UR5 para manipulación y dibujo vectorial 2D, controlada mediante PLCs Siemens S7 en TIA Portal (LAD/FBD/ST) e interfaz SCADA WinCC."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-ur5-scada"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-greenhouse-iot",
+      "collection": "projects",
+      "contentHash": "36413d2651fe45d79c9c6dc03e0d2642a1054618256628e44c3f461c14cbd0da",
+      "title": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
+      "titleEs": "Invernadero Autónomo AIoT y Gemelo Digital con LoRa",
+      "engagementType": "iot",
+      "year": 2024,
+      "projectStatus": "active",
+      "details": {
+        "en": "Autonomous precision agriculture system featuring long-range LoRa P2P and Meshtastic wireless telemetry nodes (soil NPK, humidity, temperature, CO2). Closed-loop actuation controls misting, fans, and irrigation, synchronized with a real-time 3D digital twin and an agricultural LLM Chatbot with RAG.",
+        "es": "Sistema de agricultura de precisión con red de sensores LoRa/Meshtastic, control en lazo cerrado de actuadores, gemelo digital 3D interactivo y asistente agronómico con LLM y RAG."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-greenhouse-iot"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
+    },
+    {
+      "id": "proj-aac-aidua",
+      "collection": "projects",
+      "contentHash": "27fd8c492cffe25ae45b977d3ce3ecee00da41065196b38c7dcaa933118262cf",
+      "title": "AAC Assistive Communication Platform & AIDUA Policy",
+      "titleEs": "Plataforma de Comunicación AAC y Normativa AIDUA",
+      "engagementType": "software",
+      "year": 2024,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Engineered an Augmentative and Alternative Communication (AAC) platform in React/TypeScript for individuals with speech and motor impairments. Featured alongside active AIDUA membership contributing to national Colombian NTC universal accessibility standards.",
+        "es": "Plataforma de comunicación aumentativa y alternativa (AAC) en React/TypeScript para personas con dificultades de habla y movilidad, desarrollada junto a la participación en AIDUA en la formulación de normas técnicas NTC."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects",
+        "https://portfolio-juanlemus.vercel.app/projects.json#proj-aac-aidua"
+      ],
+      "liveSourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
     }
   ]
 }

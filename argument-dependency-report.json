@@ -1,426 +1,396 @@
 {
-  "note": "Unchanged only means tracked inputs match the baseline, not that a claim is valid or reviewed.",
-  "arguments": {
-    "A01": {
-      "status": "requires_review",
+  "generatedAt": "2026-12-05T17:21:38.931Z",
+  "source": "https://portfolio-juanlemus.vercel.app/api/portfolio",
+  "liveSource": {
+    "type": "public-firestore",
+    "hash": "dbefdfecf47da91731e78f3142e2efeeda954e82565c20d0afe215f5ba307507",
+    "retrievedAt": "2026-12-05T17:21:38.930Z",
+    "documentUpdateTime": "2026-12-05T15:29:39.035276Z",
+    "changedProjectIds": [
+      "proj-mesbot",
+      "proj-icos",
+      "proj-lisbon-ai",
+      "proj-escooter-champion",
+      "proj-rocket-nozzle",
+      "proj-heat-exchanger",
+      "proj-shell-eco",
+      "proj-ur5-scada",
+      "proj-greenhouse-iot",
+      "proj-aac-aidua"
+    ]
+  },
+  "changedProjectIds": [
+    "proj-mesbot",
+    "proj-icos",
+    "proj-lisbon-ai",
+    "proj-escooter-champion",
+    "proj-rocket-nozzle",
+    "proj-heat-exchanger",
+    "proj-shell-eco",
+    "proj-ur5-scada",
+    "proj-greenhouse-iot",
+    "proj-aac-aidua"
+  ],
+  "argumentsRequiringReview": [
+    {
+      "id": "A01",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-greenhouse-iot",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A02": {
-      "status": "requires_review",
+    {
+      "id": "A02",
       "reasons": [
-        "evidence_changed:proj-ur5-scada"
+        "baseline_missing",
+        "live_project_changed:proj-ur5-scada"
       ]
     },
-    "A03": {
-      "status": "requires_review",
+    {
+      "id": "A03",
       "reasons": [
-        "evidence_changed:exp-mfg",
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing"
       ]
     },
-    "A04": {
-      "status": "requires_review",
+    {
+      "id": "A04",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience"
+        "baseline_missing"
       ]
     },
-    "A05": {
-      "status": "requires_review",
+    {
+      "id": "A05",
       "reasons": [
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing"
       ]
     },
-    "A06": {
-      "status": "requires_review",
+    {
+      "id": "A06",
       "reasons": [
-        "evidence_changed:exp-fullstack",
-        "evidence_changed:proj-aac-aidua",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-aac-aidua"
       ]
     },
-    "A07": {
-      "status": "requires_review",
+    {
+      "id": "A07",
       "reasons": [
-        "evidence_changed:proj-heat-exchanger",
-        "evidence_changed:exp-mfg",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-heat-exchanger"
       ]
     },
-    "A08": {
-      "status": "requires_review",
+    {
+      "id": "A08",
       "reasons": [
-        "evidence_changed:exp-fullstack",
-        "evidence_changed:proj-greenhouse-iot",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A09": {
-      "status": "requires_review",
+    {
+      "id": "A09",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos"
       ]
     },
-    "A10": {
-      "status": "requires_review",
+    {
+      "id": "A10",
       "reasons": [
-        "evidence_changed:proj-icos",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos"
       ]
     },
-    "A11": {
-      "status": "requires_review",
+    {
+      "id": "A11",
       "reasons": [
-        "evidence_changed:proj-escooter-champion",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-escooter-champion"
       ]
     },
-    "A12": {
-      "status": "requires_review",
+    {
+      "id": "A12",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing"
       ]
     },
-    "A13": {
-      "status": "requires_review",
+    {
+      "id": "A13",
       "reasons": [
-        "evidence_changed:exp-ieee-aess",
-        "evidence_changed:proj-ur5-scada",
-        "category_watch_removed:experience",
-        "category_watch_added:activities",
-        "argument_changed"
+        "baseline_missing",
+        "live_project_changed:proj-ur5-scada"
       ]
     },
-    "A14": {
-      "status": "requires_review",
+    {
+      "id": "A14",
       "reasons": [
-        "evidence_changed:proj-greenhouse-iot",
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A15": {
-      "status": "requires_review",
+    {
+      "id": "A15",
       "reasons": [
-        "evidence_changed:exp-fullstack",
-        "evidence_changed:proj-mesbot",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A16": {
-      "status": "requires_review",
+    {
+      "id": "A16",
       "reasons": [
-        "evidence_changed:proj-escooter-champion",
-        "evidence_changed:proj-shell-eco"
+        "baseline_missing",
+        "live_project_changed:proj-escooter-champion",
+        "live_project_changed:proj-shell-eco"
       ]
     },
-    "A17": {
-      "status": "requires_review",
+    {
+      "id": "A17",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "evidence_changed:proj-greenhouse-iot"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A18": {
-      "status": "requires_review",
+    {
+      "id": "A18",
       "reasons": [
-        "evidence_changed:exp-ieee-aess",
-        "evidence_changed:proj-shell-eco",
-        "category_watch_removed:experience",
-        "category_watch_added:activities",
-        "argument_changed"
+        "baseline_missing",
+        "live_project_changed:proj-shell-eco"
       ]
     },
-    "A19": {
-      "status": "requires_review",
+    {
+      "id": "A19",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing"
       ]
     },
-    "A20": {
-      "status": "requires_review",
+    {
+      "id": "A20",
       "reasons": [
-        "evidence_changed:proj-ur5-scada",
-        "evidence_changed:proj-heat-exchanger",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-ur5-scada",
+        "live_project_changed:proj-heat-exchanger"
       ]
     },
-    "A21": {
-      "status": "requires_review",
+    {
+      "id": "A21",
       "reasons": [
-        "evidence_changed:exp-fullstack",
-        "evidence_changed:proj-mesbot",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A22": {
-      "status": "requires_review",
+    {
+      "id": "A22",
       "reasons": [
-        "evidence_changed:proj-shell-eco"
+        "baseline_missing",
+        "live_project_changed:proj-shell-eco"
       ]
     },
-    "A23": {
-      "status": "requires_review",
+    {
+      "id": "A23",
       "reasons": [
-        "evidence_changed:proj-greenhouse-iot"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A24": {
-      "status": "requires_review",
+    {
+      "id": "A24",
       "reasons": [
-        "evidence_changed:exp-monitor",
-        "evidence_changed:exp-teach",
-        "evidence_changed:proj-aac-aidua",
-        "category_membership_changed:experience",
-        "category_watch_added:activities",
-        "category_watch_added:publications",
-        "argument_changed"
+        "baseline_missing",
+        "live_project_changed:proj-aac-aidua"
       ]
     },
-    "A25": {
-      "status": "requires_review",
+    {
+      "id": "A25",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:exp-monitor",
-        "evidence_changed:exp-mfg",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing"
       ]
     },
-    "A26": {
-      "status": "requires_review",
+    {
+      "id": "A26",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A27": {
-      "status": "requires_review",
+    {
+      "id": "A27",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A28": {
-      "status": "requires_review",
+    {
+      "id": "A28",
       "reasons": [
-        "evidence_changed:exp-monitor",
-        "evidence_changed:exp-teach",
-        "category_membership_changed:experience",
-        "category_watch_added:activities",
-        "argument_changed"
+        "baseline_missing"
       ]
     },
-    "A29": {
-      "status": "requires_review",
+    {
+      "id": "A29",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A30": {
-      "status": "requires_review",
+    {
+      "id": "A30",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A31": {
-      "status": "requires_review",
+    {
+      "id": "A31",
       "reasons": [
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "evidence_changed:proj-heat-exchanger",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai",
+        "live_project_changed:proj-heat-exchanger"
       ]
     },
-    "A32": {
-      "status": "requires_review",
+    {
+      "id": "A32",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:exp-mfg",
-        "evidence_changed:proj-ur5-scada",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-ur5-scada"
       ]
     },
-    "A33": {
-      "status": "requires_review",
+    {
+      "id": "A33",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A34": {
-      "status": "requires_review",
+    {
+      "id": "A34",
       "reasons": [
-        "evidence_changed:exp-capsab",
-        "evidence_changed:proj-icos",
-        "evidence_changed:proj-lisbon-ai",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-icos",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A35": {
-      "status": "requires_review",
+    {
+      "id": "A35",
       "reasons": [
-        "evidence_changed:proj-ur5-scada",
-        "evidence_changed:exp-mfg",
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-ur5-scada"
       ]
     },
-    "A36": {
-      "status": "requires_review",
+    {
+      "id": "A36",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "evidence_changed:proj-aac-aidua",
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot",
+        "live_project_changed:proj-aac-aidua"
       ]
     },
-    "A37": {
-      "status": "requires_review",
+    {
+      "id": "A37",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A38": {
-      "status": "requires_review",
+    {
+      "id": "A38",
       "reasons": [
-        "evidence_changed:proj-greenhouse-iot",
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A39": {
-      "status": "requires_review",
+    {
+      "id": "A39",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A40": {
-      "status": "requires_review",
+    {
+      "id": "A40",
       "reasons": [
-        "evidence_changed:proj-heat-exchanger",
-        "evidence_changed:proj-shell-eco",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-heat-exchanger",
+        "live_project_changed:proj-shell-eco"
       ]
     },
-    "A41": {
-      "status": "requires_review",
+    {
+      "id": "A41",
       "reasons": [
-        "evidence_changed:proj-shell-eco",
-        "evidence_changed:exp-nrg",
-        "category_watch_removed:experience",
-        "category_watch_added:activities",
-        "category_watch_added:publications",
-        "argument_changed"
+        "baseline_missing",
+        "live_project_changed:proj-shell-eco"
       ]
     },
-    "A42": {
-      "status": "requires_review",
+    {
+      "id": "A42",
       "reasons": [
-        "category_watch_added:publications"
+        "baseline_missing"
       ]
     },
-    "A43": {
-      "status": "requires_review",
+    {
+      "id": "A43",
       "reasons": [
-        "evidence_changed:exp-mfg",
-        "evidence_changed:exp-fullstack",
-        "evidence_changed:proj-greenhouse-iot",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A44": {
-      "status": "requires_review",
+    {
+      "id": "A44",
       "reasons": [
-        "evidence_changed:exp-nrg",
-        "evidence_changed:exp-monitor",
-        "evidence_changed:exp-capsab",
-        "category_membership_changed:experience",
-        "category_watch_added:activities",
-        "category_watch_added:publications",
-        "argument_changed"
+        "baseline_missing"
       ]
     },
-    "A45": {
-      "status": "requires_review",
+    {
+      "id": "A45",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A46": {
-      "status": "requires_review",
+    {
+      "id": "A46",
       "reasons": [
-        "evidence_changed:proj-lisbon-ai",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-lisbon-ai"
       ]
     },
-    "A47": {
-      "status": "requires_review",
+    {
+      "id": "A47",
       "reasons": [
-        "evidence_changed:proj-greenhouse-iot",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot"
       ]
     },
-    "A48": {
-      "status": "requires_review",
+    {
+      "id": "A48",
       "reasons": [
-        "evidence_changed:proj-escooter-champion"
+        "baseline_missing",
+        "live_project_changed:proj-escooter-champion"
       ]
     },
-    "A49": {
-      "status": "requires_review",
+    {
+      "id": "A49",
       "reasons": [
-        "evidence_changed:proj-mesbot",
-        "evidence_changed:exp-fullstack",
-        "category_membership_changed:experience"
+        "baseline_missing",
+        "live_project_changed:proj-mesbot"
       ]
     },
-    "A50": {
-      "status": "requires_review",
+    {
+      "id": "A50",
       "reasons": [
-        "evidence_changed:proj-greenhouse-iot",
-        "evidence_changed:proj-ur5-scada",
-        "category_watch_added:publications"
+        "baseline_missing",
+        "live_project_changed:proj-greenhouse-iot",
+        "live_project_changed:proj-ur5-scada"
       ]
     }
+  ],
+  "counts": {
+    "projects": 10,
+    "arguments": 50,
+    "argumentsRequiringReview": 50
   }
 }

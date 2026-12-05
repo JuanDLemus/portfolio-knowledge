@@ -145,11 +145,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-greenhouse-iot",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -314,9 +313,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-ur5-scada"
+          "baseline_missing",
+          "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -460,9 +460,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-mfg",
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -612,8 +610,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -763,8 +760,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -914,11 +910,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-fullstack",
-          "evidence_changed:proj-aac-aidua",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1066,11 +1061,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-heat-exchanger",
-          "evidence_changed:exp-mfg",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1218,11 +1212,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-fullstack",
-          "evidence_changed:proj-greenhouse-iot",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1372,12 +1365,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1515,10 +1506,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-icos",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1685,10 +1676,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-escooter-champion",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -1852,9 +1843,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -2004,13 +1993,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-ieee-aess",
-          "evidence_changed:proj-ur5-scada",
-          "category_watch_removed:experience",
-          "category_watch_added:activities",
-          "argument_changed"
+          "baseline_missing",
+          "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2158,11 +2144,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-greenhouse-iot",
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2310,11 +2295,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-fullstack",
-          "evidence_changed:proj-mesbot",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2464,10 +2448,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-escooter-champion",
-          "evidence_changed:proj-shell-eco"
+          "baseline_missing",
+          "live_project_changed:proj-escooter-champion",
+          "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2617,10 +2602,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "evidence_changed:proj-greenhouse-iot"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2768,13 +2754,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-ieee-aess",
-          "evidence_changed:proj-shell-eco",
-          "category_watch_removed:experience",
-          "category_watch_added:activities",
-          "argument_changed"
+          "baseline_missing",
+          "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -2937,9 +2920,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -3093,11 +3074,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-ur5-scada",
-          "evidence_changed:proj-heat-exchanger",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-ur5-scada",
+          "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -3245,11 +3226,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-fullstack",
-          "evidence_changed:proj-mesbot",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -3414,9 +3394,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-shell-eco"
+          "baseline_missing",
+          "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -3581,9 +3562,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-greenhouse-iot"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -3745,15 +3727,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-monitor",
-          "evidence_changed:exp-teach",
-          "evidence_changed:proj-aac-aidua",
-          "category_membership_changed:experience",
-          "category_watch_added:activities",
-          "category_watch_added:publications",
-          "argument_changed"
+          "baseline_missing",
+          "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -3910,11 +3887,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:exp-monitor",
-          "evidence_changed:exp-mfg",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -3992,13 +3965,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4071,13 +4042,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4147,11 +4116,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-monitor",
-          "evidence_changed:exp-teach",
-          "category_membership_changed:experience",
-          "category_watch_added:activities",
-          "argument_changed"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -4226,13 +4191,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4305,13 +4268,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4383,12 +4344,12 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "evidence_changed:proj-heat-exchanger",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai",
+          "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4461,13 +4422,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:exp-mfg",
-          "evidence_changed:proj-ur5-scada",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4543,13 +4501,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4625,13 +4581,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-capsab",
-          "evidence_changed:proj-icos",
-          "evidence_changed:proj-lisbon-ai",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-icos",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4704,13 +4658,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-ur5-scada",
-          "evidence_changed:exp-mfg",
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4783,13 +4734,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "evidence_changed:proj-aac-aidua",
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot",
+          "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4859,11 +4808,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -4933,11 +4881,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-greenhouse-iot",
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5007,10 +4954,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5081,11 +5028,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-heat-exchanger",
-          "evidence_changed:proj-shell-eco",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-heat-exchanger",
+          "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5157,14 +5104,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-shell-eco",
-          "evidence_changed:exp-nrg",
-          "category_watch_removed:experience",
-          "category_watch_added:activities",
-          "category_watch_added:publications",
-          "argument_changed"
+          "baseline_missing",
+          "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5236,7 +5179,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "category_watch_added:publications"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -5309,12 +5252,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-mfg",
-          "evidence_changed:exp-fullstack",
-          "evidence_changed:proj-greenhouse-iot",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5390,13 +5331,7 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:exp-nrg",
-          "evidence_changed:exp-monitor",
-          "evidence_changed:exp-capsab",
-          "category_membership_changed:experience",
-          "category_watch_added:activities",
-          "category_watch_added:publications",
-          "argument_changed"
+          "baseline_missing"
         ],
         "meaning": "Change detection only; unchanged does not mean reviewed or valid."
       }
@@ -5468,11 +5403,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5542,10 +5476,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-lisbon-ai",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5615,10 +5549,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-greenhouse-iot",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5686,9 +5620,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-escooter-champion"
+          "baseline_missing",
+          "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5758,11 +5693,10 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-mesbot",
-          "evidence_changed:exp-fullstack",
-          "category_membership_changed:experience"
+          "baseline_missing",
+          "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     },
     {
@@ -5833,11 +5767,11 @@
       "dependencyTracking": {
         "status": "requires_review",
         "reasons": [
-          "evidence_changed:proj-greenhouse-iot",
-          "evidence_changed:proj-ur5-scada",
-          "category_watch_added:publications"
+          "baseline_missing",
+          "live_project_changed:proj-greenhouse-iot",
+          "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
       }
     }
   ]
