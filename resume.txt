@@ -87,9 +87,13 @@ Model Context Protocol: Advanced topics | Claude Academy | https://academy.claud
 Introduction to Model Context Protocol | Claude Academy | https://academy.claude.com/verify/ae4dc3781842a93c9a01c793b429053d
 Linux Unhatched | Cisco · NDG | https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd
 Introduction to IoT | Cisco | https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/
-Lean Manufacturing Foundations | Kaizen Institute Colombia
+Lean Manufacturing Foundations | Kaizen Institute Colombia | /certificates/kaizen-lean-manufacturing-foundations.pdf
 Networking Essentials | Cisco | https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188
 Introduction to Packet Tracer | Cisco | https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660
+Tool use with the Messages API | Claude Academy | https://academy.claude.com/verify/b1150392e735492043c68cb2959e4a5b
+Claude Platform 101 | Claude Academy | https://academy.claude.com/verify/bb1df4f200e24d9f59f8897d1aeb6a5a
+Claude Code 101 | Claude Academy | https://academy.claude.com/verify/77d4b37110317ec0e65d774bfbb8bf44
+Endpoint Security | Cisco | https://www.credly.com/badges/c3f3b976-7108-4dbc-b780-f79b7146f049
 Jetpack Compose | Build | Google Developer Program | https://me.developers.google.com/badges/events/io/2022/android/3-build?u=juandlemusr
 Gemini Agent Ready | Google Developer Program | https://me.developers.google.com/badges/community/gear?u=juandlemusr
 Android Studio User | Google Developer Program | https://me.developers.google.com/badges/activity/android/install-android-studio?u=juandlemusr
@@ -98,6 +102,13 @@ Android SDK Platform Tools | Google Developer Program | https://me.developers.go
 Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
 I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
 Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
+Web Vitals | Google Developer Program | https://me.developers.google.com/badges/playlists/web-vitals?u=juandlemusr
+Architecture Components | Google Developer Program | https://me.developers.google.com/badges/playlists/android/android-basics-compose-unit-4-pathway-1?u=juandlemusr
+Build an Android app with Jetpack Compose and Firebase | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-android-jetpack?u=juandlemusr
+Passwordless login on the web with passkeys | Google Developer Program | https://me.developers.google.com/badges/playlists/passkeys-web?u=juandlemusr
+Use MFA, blocking functions, and cross-service Security Rules | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-mfa-security-rules?u=juandlemusr
+Combine layers of Firebase Security to protect your app | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-security-layers?u=juandlemusr
+Cloud Run and serverless computing | Google Developer Program | https://me.developers.google.com/badges/playlists/cloud/cloud-run-serverless-computing?u=juandlemusr
 
 Juan Diego Lemus Rey
 Estudiante de Ingeniería Mecánica e Informática
@@ -188,9 +199,13 @@ Model Context Protocol: Advanced topics | Claude Academy | https://academy.claud
 Introduction to Model Context Protocol | Claude Academy | https://academy.claude.com/verify/ae4dc3781842a93c9a01c793b429053d
 Linux Unhatched | Cisco · NDG | https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd
 Introduction to IoT | Cisco | https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/
-Lean Manufacturing Foundations | Kaizen Institute Colombia
+Lean Manufacturing Foundations | Kaizen Institute Colombia | /certificates/kaizen-lean-manufacturing-foundations.pdf
 Networking Essentials | Cisco | https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188
 Introduction to Packet Tracer | Cisco | https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660
+Tool use with the Messages API | Claude Academy | https://academy.claude.com/verify/b1150392e735492043c68cb2959e4a5b
+Claude Platform 101 | Claude Academy | https://academy.claude.com/verify/bb1df4f200e24d9f59f8897d1aeb6a5a
+Claude Code 101 | Claude Academy | https://academy.claude.com/verify/77d4b37110317ec0e65d774bfbb8bf44
+Endpoint Security | Cisco | https://www.credly.com/badges/c3f3b976-7108-4dbc-b780-f79b7146f049
 Jetpack Compose | Build | Google Developer Program | https://me.developers.google.com/badges/events/io/2022/android/3-build?u=juandlemusr
 Gemini Agent Ready | Google Developer Program | https://me.developers.google.com/badges/community/gear?u=juandlemusr
 Android Studio User | Google Developer Program | https://me.developers.google.com/badges/activity/android/install-android-studio?u=juandlemusr
@@ -199,3 +214,10 @@ Android SDK Platform Tools | Google Developer Program | https://me.developers.go
 Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
 I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
 Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
+Web Vitals | Google Developer Program | https://me.developers.google.com/badges/playlists/web-vitals?u=juandlemusr
+Architecture Components | Google Developer Program | https://me.developers.google.com/badges/playlists/android/android-basics-compose-unit-4-pathway-1?u=juandlemusr
+Build an Android app with Jetpack Compose and Firebase | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-android-jetpack?u=juandlemusr
+Passwordless login on the web with passkeys | Google Developer Program | https://me.developers.google.com/badges/playlists/passkeys-web?u=juandlemusr
+Use MFA, blocking functions, and cross-service Security Rules | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-mfa-security-rules?u=juandlemusr
+Combine layers of Firebase Security to protect your app | Google Developer Program | https://me.developers.google.com/badges/playlists/firebase/firebase-security-layers?u=juandlemusr
+Cloud Run and serverless computing | Google Developer Program | https://me.developers.google.com/badges/playlists/cloud/cloud-run-serverless-computing?u=juandlemusr

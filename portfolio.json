@@ -2,13 +2,66 @@
   "schemaVersion": 1,
   "name": "Juan Diego Lemus Rey",
   "canonicalWebsite": "https://portfolio-juanlemus.vercel.app",
-  "retrievedAt": "2026-12-05T20:26:42.557Z",
+  "retrievedAt": "2026-12-05T21:12:27.816Z",
   "liveSource": {
-    "type": "public-firestore",
+    "type": "public-firestore-plus-github-authoring",
     "hash": "dbefdfecf47da91731e78f3142e2efeeda954e82565c20d0afe215f5ba307507",
-    "retrievedAt": "2026-12-05T20:26:42.556Z",
+    "retrievedAt": "2026-12-05T21:12:27.815Z",
     "documentUpdateTime": "2026-12-05T15:29:39.035276Z",
-    "changedProjectIds": []
+    "changedProjectIds": [],
+    "authoringUpdatedAt": null,
+    "affectedArgumentIds": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "A28",
+      "A29",
+      "A30",
+      "A31",
+      "A32",
+      "A33",
+      "A34",
+      "A35",
+      "A36",
+      "A37",
+      "A38",
+      "A39",
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A44",
+      "A45",
+      "A46",
+      "A47",
+      "A48",
+      "A49",
+      "A50"
+    ]
   },
   "note": "Public portfolio snapshot refreshed from the live read API at export time. Claims are portfolio-reported unless evidence says otherwise; inspect dependencyTracking before relying on affected arguments.",
   "profile": {
@@ -530,7 +583,7 @@
         "id": "cert-claude-code",
         "name": "Claude Code in action",
         "provider": "Claude Academy",
-        "issue_date": "2026-11-17T21:56:05.590Z",
+        "issue_date": "2026-11-17T21:56:05.59Z",
         "credential_url": "https://academy.claude.com/verify/8b3e0b44e8b72484b15e7e2b3bfd28fd",
         "image": "/certificates/claude-code-in-action.svg",
         "kind": "course",
@@ -569,7 +622,7 @@
         "id": "cert-linux",
         "name": "Linux Unhatched",
         "provider": "Cisco · NDG",
-        "issue_date": "2025-03-01T05:00:00.000Z",
+        "issue_date": "2025-03-01T05:00:00Z",
         "credential_url": "https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd",
         "image": "https://images.credly.com/images/f25ec9d4-c59d-49b9-944a-f160012e81cd/linkedin_thumb_image.png",
         "kind": "course",
@@ -582,7 +635,7 @@
         "id": "cert-iot",
         "name": "Introduction to IoT",
         "provider": "Cisco",
-        "issue_date": "2025-02-01T05:00:00.000Z",
+        "issue_date": "2025-02-01T05:00:00Z",
         "credential_url": "https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/",
         "image": "https://images.credly.com/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/linkedin_thumb_Intro2IoT.png",
         "kind": "course",
@@ -595,13 +648,20 @@
         "id": "cert-lean",
         "name": "Lean Manufacturing Foundations",
         "provider": "Kaizen Institute Colombia",
-        "issue_date": "2024-07-01T05:00:00.000Z"
+        "issue_date": "2024-07-01T05:00:00Z",
+        "credential_url": "/certificates/kaizen-lean-manufacturing-foundations.pdf",
+        "image": "/certificates/kaizen-institute-logo.png",
+        "kind": "course",
+        "description": {
+          "en": "36-hour certificate of completion.",
+          "es": "Certificado de finalización de 36 horas."
+        }
       },
       {
         "id": "cert-net",
         "name": "Networking Essentials",
         "provider": "Cisco",
-        "issue_date": "2023-05-01T05:00:00.000Z",
+        "issue_date": "2023-05-01T05:00:00Z",
         "credential_url": "https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188",
         "image": "https://images.credly.com/images/d7f73336-9adb-4833-a602-761837a33ba3/linkedin_thumb_NetworkingEssentials-01.png",
         "kind": "course",
@@ -614,13 +674,65 @@
         "id": "cert-pt",
         "name": "Introduction to Packet Tracer",
         "provider": "Cisco",
-        "issue_date": "2023-02-01T05:00:00.000Z",
+        "issue_date": "2023-02-01T05:00:00Z",
         "credential_url": "https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660",
         "image": "https://images.credly.com/images/09b6d58c-763a-4b40-aea1-787d8f46bbcd/linkedin_thumb_Intro2PT.png",
         "kind": "course",
         "description": {
           "en": "Create digital models of IP networks and IoT systems with Cisco Packet Tracer.",
           "es": "Creación de modelos digitales de redes IP y sistemas IoT con Cisco Packet Tracer."
+        }
+      },
+      {
+        "id": "cert-tool-messages-api",
+        "name": "Tool use with the Messages API",
+        "provider": "Claude Academy",
+        "issue_date": "2026-11-18T13:46:50.789Z",
+        "credential_url": "https://academy.claude.com/verify/b1150392e735492043c68cb2959e4a5b",
+        "image": "/certificates/tool-use-messages-api.svg",
+        "kind": "course",
+        "description": {
+          "en": "Completed Claude Academy course.",
+          "es": "Curso completado en Claude Academy."
+        }
+      },
+      {
+        "id": "cert-claude-platform-101",
+        "name": "Claude Platform 101",
+        "provider": "Claude Academy",
+        "issue_date": "2026-11-18T13:54:42.265Z",
+        "credential_url": "https://academy.claude.com/verify/bb1df4f200e24d9f59f8897d1aeb6a5a",
+        "image": "/certificates/claude-platform-101.svg",
+        "kind": "course",
+        "description": {
+          "en": "Completed Claude Academy course.",
+          "es": "Curso completado en Claude Academy."
+        }
+      },
+      {
+        "id": "cert-claude-code-101",
+        "name": "Claude Code 101",
+        "provider": "Claude Academy",
+        "issue_date": "2026-11-18T14:02:07.3Z",
+        "credential_url": "https://academy.claude.com/verify/77d4b37110317ec0e65d774bfbb8bf44",
+        "image": "/certificates/claude-code-101.svg",
+        "kind": "course",
+        "description": {
+          "en": "Completed Claude Academy course.",
+          "es": "Curso completado en Claude Academy."
+        }
+      },
+      {
+        "id": "cert-cisco-endpoint-security",
+        "name": "Endpoint Security",
+        "provider": "Cisco",
+        "issue_date": "",
+        "credential_url": "https://www.credly.com/badges/c3f3b976-7108-4dbc-b780-f79b7146f049",
+        "image": "https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/linkedin_thumb_EndpointSecurity.png",
+        "kind": "course",
+        "description": {
+          "en": "Cisco course badge in endpoint security.",
+          "es": "Insignia de curso de Cisco sobre seguridad de endpoints."
         }
       },
       {
@@ -717,6 +829,90 @@
         "description": {
           "en": "A program notification badge, not a certification.",
           "es": "Insignia de notificación del programa; no es una certificación."
+        }
+      },
+      {
+        "id": "badge-g10",
+        "name": "Web Vitals",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/web-vitals?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/web-vitals/web-vitals.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Measure and improve website performance with Web Vitals.",
+          "es": "Mide y mejora el rendimiento de sitios web con Web Vitals."
+        }
+      },
+      {
+        "id": "badge-g11",
+        "name": "Architecture Components",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/android/android-basics-compose-unit-4-pathway-1?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/android/android-basics-compose-unit-4-pathway-1/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "An Android Basics with Compose pathway badge focused on architecture components.",
+          "es": "Insignia de una ruta de Android Basics with Compose sobre componentes de arquitectura."
+        }
+      },
+      {
+        "id": "badge-g12",
+        "name": "Build an Android app with Jetpack Compose and Firebase",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-android-jetpack?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-android-jetpack/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Build an Android app that combines Jetpack Compose and Firebase.",
+          "es": "Crea una aplicación Android que combina Jetpack Compose y Firebase."
+        }
+      },
+      {
+        "id": "badge-g13",
+        "name": "Passwordless login on the web with passkeys",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/passkeys-web?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/passkeys-web/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Implement passwordless authentication with passkeys on the web.",
+          "es": "Implementa autenticación sin contraseña con passkeys en la web."
+        }
+      },
+      {
+        "id": "badge-g14",
+        "name": "Use MFA, blocking functions, and cross-service Security Rules",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-mfa-security-rules?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-mfa-security-rules/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Apply Firebase MFA, blocking functions, App Check, and cross-service Security Rules.",
+          "es": "Aplica MFA, funciones de bloqueo, App Check y Security Rules entre servicios de Firebase."
+        }
+      },
+      {
+        "id": "badge-g15",
+        "name": "Combine layers of Firebase Security to protect your app",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-security-layers?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-security-layers/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Use multiple Firebase security layers to protect an application.",
+          "es": "Usa varias capas de seguridad de Firebase para proteger una aplicación."
+        }
+      },
+      {
+        "id": "badge-g16",
+        "name": "Cloud Run and serverless computing",
+        "provider": "Google Developer Program",
+        "credential_url": "https://me.developers.google.com/badges/playlists/cloud/cloud-run-serverless-computing?u=juandlemusr",
+        "image": "https://developers.google.com/static/profile/badges/playlists/cloud/cloud-run-serverless-computing/badge.svg",
+        "kind": "skill",
+        "description": {
+          "en": "Deploy serverless services and jobs with Cloud Run.",
+          "es": "Despliega servicios y tareas serverless con Cloud Run."
         }
       }
     ]
@@ -878,7 +1074,7 @@
       "id": "cert-claude-code",
       "name": "Claude Code in action",
       "provider": "Claude Academy",
-      "issue_date": "2026-11-17T21:56:05.590Z",
+      "issue_date": "2026-11-17T21:56:05.59Z",
       "credential_url": "https://academy.claude.com/verify/8b3e0b44e8b72484b15e7e2b3bfd28fd",
       "image": "/certificates/claude-code-in-action.svg",
       "kind": "course",
@@ -917,7 +1113,7 @@
       "id": "cert-linux",
       "name": "Linux Unhatched",
       "provider": "Cisco · NDG",
-      "issue_date": "2025-03-01T05:00:00.000Z",
+      "issue_date": "2025-03-01T05:00:00Z",
       "credential_url": "https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd",
       "image": "https://images.credly.com/images/f25ec9d4-c59d-49b9-944a-f160012e81cd/linkedin_thumb_image.png",
       "kind": "course",
@@ -930,7 +1126,7 @@
       "id": "cert-iot",
       "name": "Introduction to IoT",
       "provider": "Cisco",
-      "issue_date": "2025-02-01T05:00:00.000Z",
+      "issue_date": "2025-02-01T05:00:00Z",
       "credential_url": "https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/",
       "image": "https://images.credly.com/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/linkedin_thumb_Intro2IoT.png",
       "kind": "course",
@@ -943,13 +1139,20 @@
       "id": "cert-lean",
       "name": "Lean Manufacturing Foundations",
       "provider": "Kaizen Institute Colombia",
-      "issue_date": "2024-07-01T05:00:00.000Z"
+      "issue_date": "2024-07-01T05:00:00Z",
+      "credential_url": "/certificates/kaizen-lean-manufacturing-foundations.pdf",
+      "image": "/certificates/kaizen-institute-logo.png",
+      "kind": "course",
+      "description": {
+        "en": "36-hour certificate of completion.",
+        "es": "Certificado de finalización de 36 horas."
+      }
     },
     {
       "id": "cert-net",
       "name": "Networking Essentials",
       "provider": "Cisco",
-      "issue_date": "2023-05-01T05:00:00.000Z",
+      "issue_date": "2023-05-01T05:00:00Z",
       "credential_url": "https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188",
       "image": "https://images.credly.com/images/d7f73336-9adb-4833-a602-761837a33ba3/linkedin_thumb_NetworkingEssentials-01.png",
       "kind": "course",
@@ -962,13 +1165,65 @@
       "id": "cert-pt",
       "name": "Introduction to Packet Tracer",
       "provider": "Cisco",
-      "issue_date": "2023-02-01T05:00:00.000Z",
+      "issue_date": "2023-02-01T05:00:00Z",
       "credential_url": "https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660",
       "image": "https://images.credly.com/images/09b6d58c-763a-4b40-aea1-787d8f46bbcd/linkedin_thumb_Intro2PT.png",
       "kind": "course",
       "description": {
         "en": "Create digital models of IP networks and IoT systems with Cisco Packet Tracer.",
         "es": "Creación de modelos digitales de redes IP y sistemas IoT con Cisco Packet Tracer."
+      }
+    },
+    {
+      "id": "cert-tool-messages-api",
+      "name": "Tool use with the Messages API",
+      "provider": "Claude Academy",
+      "issue_date": "2026-11-18T13:46:50.789Z",
+      "credential_url": "https://academy.claude.com/verify/b1150392e735492043c68cb2959e4a5b",
+      "image": "/certificates/tool-use-messages-api.svg",
+      "kind": "course",
+      "description": {
+        "en": "Completed Claude Academy course.",
+        "es": "Curso completado en Claude Academy."
+      }
+    },
+    {
+      "id": "cert-claude-platform-101",
+      "name": "Claude Platform 101",
+      "provider": "Claude Academy",
+      "issue_date": "2026-11-18T13:54:42.265Z",
+      "credential_url": "https://academy.claude.com/verify/bb1df4f200e24d9f59f8897d1aeb6a5a",
+      "image": "/certificates/claude-platform-101.svg",
+      "kind": "course",
+      "description": {
+        "en": "Completed Claude Academy course.",
+        "es": "Curso completado en Claude Academy."
+      }
+    },
+    {
+      "id": "cert-claude-code-101",
+      "name": "Claude Code 101",
+      "provider": "Claude Academy",
+      "issue_date": "2026-11-18T14:02:07.3Z",
+      "credential_url": "https://academy.claude.com/verify/77d4b37110317ec0e65d774bfbb8bf44",
+      "image": "/certificates/claude-code-101.svg",
+      "kind": "course",
+      "description": {
+        "en": "Completed Claude Academy course.",
+        "es": "Curso completado en Claude Academy."
+      }
+    },
+    {
+      "id": "cert-cisco-endpoint-security",
+      "name": "Endpoint Security",
+      "provider": "Cisco",
+      "issue_date": "",
+      "credential_url": "https://www.credly.com/badges/c3f3b976-7108-4dbc-b780-f79b7146f049",
+      "image": "https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/linkedin_thumb_EndpointSecurity.png",
+      "kind": "course",
+      "description": {
+        "en": "Cisco course badge in endpoint security.",
+        "es": "Insignia de curso de Cisco sobre seguridad de endpoints."
       }
     },
     {
@@ -1065,6 +1320,90 @@
       "description": {
         "en": "A program notification badge, not a certification.",
         "es": "Insignia de notificación del programa; no es una certificación."
+      }
+    },
+    {
+      "id": "badge-g10",
+      "name": "Web Vitals",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/web-vitals?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/web-vitals/web-vitals.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Measure and improve website performance with Web Vitals.",
+        "es": "Mide y mejora el rendimiento de sitios web con Web Vitals."
+      }
+    },
+    {
+      "id": "badge-g11",
+      "name": "Architecture Components",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/android/android-basics-compose-unit-4-pathway-1?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/android/android-basics-compose-unit-4-pathway-1/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "An Android Basics with Compose pathway badge focused on architecture components.",
+        "es": "Insignia de una ruta de Android Basics with Compose sobre componentes de arquitectura."
+      }
+    },
+    {
+      "id": "badge-g12",
+      "name": "Build an Android app with Jetpack Compose and Firebase",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-android-jetpack?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-android-jetpack/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Build an Android app that combines Jetpack Compose and Firebase.",
+        "es": "Crea una aplicación Android que combina Jetpack Compose y Firebase."
+      }
+    },
+    {
+      "id": "badge-g13",
+      "name": "Passwordless login on the web with passkeys",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/passkeys-web?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/passkeys-web/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Implement passwordless authentication with passkeys on the web.",
+        "es": "Implementa autenticación sin contraseña con passkeys en la web."
+      }
+    },
+    {
+      "id": "badge-g14",
+      "name": "Use MFA, blocking functions, and cross-service Security Rules",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-mfa-security-rules?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-mfa-security-rules/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Apply Firebase MFA, blocking functions, App Check, and cross-service Security Rules.",
+        "es": "Aplica MFA, funciones de bloqueo, App Check y Security Rules entre servicios de Firebase."
+      }
+    },
+    {
+      "id": "badge-g15",
+      "name": "Combine layers of Firebase Security to protect your app",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/firebase/firebase-security-layers?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/firebase/firebase-security-layers/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Use multiple Firebase security layers to protect an application.",
+        "es": "Usa varias capas de seguridad de Firebase para proteger una aplicación."
+      }
+    },
+    {
+      "id": "badge-g16",
+      "name": "Cloud Run and serverless computing",
+      "provider": "Google Developer Program",
+      "credential_url": "https://me.developers.google.com/badges/playlists/cloud/cloud-run-serverless-computing?u=juandlemusr",
+      "image": "https://developers.google.com/static/profile/badges/playlists/cloud/cloud-run-serverless-computing/badge.svg",
+      "kind": "skill",
+      "description": {
+        "en": "Deploy serverless services and jobs with Cloud Run.",
+        "es": "Despliega servicios y tareas serverless con Cloud Run."
       }
     }
   ],
@@ -1867,7 +2206,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2035,7 +2374,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2181,7 +2520,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2331,7 +2670,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2481,7 +2820,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2632,7 +2971,7 @@
           "baseline_missing",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2783,7 +3122,7 @@
           "baseline_missing",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2934,7 +3273,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3087,7 +3426,7 @@
           "baseline_missing",
           "live_project_changed:proj-icos"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3228,7 +3567,7 @@
           "baseline_missing",
           "live_project_changed:proj-icos"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3398,7 +3737,7 @@
           "baseline_missing",
           "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3564,7 +3903,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3715,7 +4054,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3866,7 +4205,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4017,7 +4356,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4171,7 +4510,7 @@
           "live_project_changed:proj-escooter-champion",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4325,7 +4664,7 @@
           "live_project_changed:proj-mesbot",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4476,7 +4815,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4641,7 +4980,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4797,7 +5136,7 @@
           "live_project_changed:proj-ur5-scada",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4948,7 +5287,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5116,7 +5455,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5284,7 +5623,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5449,7 +5788,7 @@
           "baseline_missing",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5608,7 +5947,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5688,7 +6027,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5765,7 +6104,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5837,7 +6176,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5914,7 +6253,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5991,7 +6330,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6068,7 +6407,7 @@
           "live_project_changed:proj-lisbon-ai",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6144,7 +6483,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6224,7 +6563,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6304,7 +6643,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6380,7 +6719,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6457,7 +6796,7 @@
           "live_project_changed:proj-mesbot",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6530,7 +6869,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6603,7 +6942,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6676,7 +7015,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6751,7 +7090,7 @@
           "live_project_changed:proj-heat-exchanger",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6826,7 +7165,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6900,7 +7239,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -6974,7 +7313,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7052,7 +7391,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7125,7 +7464,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7198,7 +7537,7 @@
           "baseline_missing",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7271,7 +7610,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7342,7 +7681,7 @@
           "baseline_missing",
           "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7415,7 +7754,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -7490,7 +7829,7 @@
           "live_project_changed:proj-greenhouse-iot",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     }
   ]

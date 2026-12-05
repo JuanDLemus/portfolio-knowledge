@@ -148,7 +148,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -316,7 +316,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -462,7 +462,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -612,7 +612,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -762,7 +762,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -913,7 +913,7 @@
           "baseline_missing",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1064,7 +1064,7 @@
           "baseline_missing",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1215,7 +1215,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1368,7 +1368,7 @@
           "baseline_missing",
           "live_project_changed:proj-icos"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1509,7 +1509,7 @@
           "baseline_missing",
           "live_project_changed:proj-icos"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1679,7 +1679,7 @@
           "baseline_missing",
           "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1845,7 +1845,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -1996,7 +1996,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2147,7 +2147,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2298,7 +2298,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2452,7 +2452,7 @@
           "live_project_changed:proj-escooter-champion",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2606,7 +2606,7 @@
           "live_project_changed:proj-mesbot",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2757,7 +2757,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -2922,7 +2922,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3078,7 +3078,7 @@
           "live_project_changed:proj-ur5-scada",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3229,7 +3229,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3397,7 +3397,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3565,7 +3565,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3730,7 +3730,7 @@
           "baseline_missing",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3889,7 +3889,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -3969,7 +3969,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4046,7 +4046,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4118,7 +4118,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4195,7 +4195,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4272,7 +4272,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4349,7 +4349,7 @@
           "live_project_changed:proj-lisbon-ai",
           "live_project_changed:proj-heat-exchanger"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4425,7 +4425,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4505,7 +4505,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4585,7 +4585,7 @@
           "live_project_changed:proj-icos",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4661,7 +4661,7 @@
           "baseline_missing",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4738,7 +4738,7 @@
           "live_project_changed:proj-mesbot",
           "live_project_changed:proj-aac-aidua"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4811,7 +4811,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4884,7 +4884,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -4957,7 +4957,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5032,7 +5032,7 @@
           "live_project_changed:proj-heat-exchanger",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5107,7 +5107,7 @@
           "baseline_missing",
           "live_project_changed:proj-shell-eco"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5181,7 +5181,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5255,7 +5255,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5333,7 +5333,7 @@
         "reasons": [
           "baseline_missing"
         ],
-        "meaning": "Change detection only; unchanged does not mean reviewed or valid."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5406,7 +5406,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5479,7 +5479,7 @@
           "baseline_missing",
           "live_project_changed:proj-lisbon-ai"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5552,7 +5552,7 @@
           "baseline_missing",
           "live_project_changed:proj-greenhouse-iot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5623,7 +5623,7 @@
           "baseline_missing",
           "live_project_changed:proj-escooter-champion"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5696,7 +5696,7 @@
           "baseline_missing",
           "live_project_changed:proj-mesbot"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     },
     {
@@ -5771,7 +5771,7 @@
           "live_project_changed:proj-greenhouse-iot",
           "live_project_changed:proj-ur5-scada"
         ],
-        "meaning": "Live project evidence changed since the published argument snapshot; review the argument before relying on it."
+        "meaning": "A portfolio record used by this argument changed after its last explicit review. Regenerate or review it before reuse."
       }
     }
   ]
