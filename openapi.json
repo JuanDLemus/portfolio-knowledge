@@ -1,0 +1,419 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Juan Diego Lemus Rey — Public Portfolio Retrieval API",
+    "version": "1.0.0",
+    "description": "Unauthenticated, read-only retrieval for people, LLMs, search engines, and ATS tools. Portfolio claims are self-reported unless an evidence record states otherwise. No create, update, delete, opportunity-research, or document-generation actions are exposed."
+  },
+  "servers": [
+    {
+      "url": "https://portfolio-juanlemus.vercel.app"
+    }
+  ],
+  "paths": {
+    "/api": {
+      "get": {
+        "operationId": "discoverPortfolioResources",
+        "summary": "Discover public portfolio resources",
+        "responses": {
+          "200": {
+            "description": "Resource directory",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/portfolio": {
+      "get": {
+        "operationId": "readPortfolio",
+        "summary": "Read profile, evidence, credentials, and all 50 arguments",
+        "responses": {
+          "200": {
+            "description": "Public portfolio data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "profile",
+                    "evidence",
+                    "arguments",
+                    "credentials"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "profile": {
+                      "type": "object"
+                    },
+                    "evidence": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "arguments": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "credentials": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "liveSource": {
+                      "type": "object"
+                    },
+                    "note": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/openapi.json": {
+      "get": {
+        "operationId": "readOpenApiSpecificationAlias",
+        "summary": "Read the OpenAPI specification",
+        "responses": {
+          "200": {
+            "description": "OpenAPI 3.1 document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/profile.json": {
+      "get": {
+        "operationId": "read_profile_json",
+        "summary": "Read profile.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/resume.json": {
+      "get": {
+        "operationId": "read_resume_json",
+        "summary": "Read resume.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/resume.txt": {
+      "get": {
+        "operationId": "read_resume_txt",
+        "summary": "Read resume.txt",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/projects.json": {
+      "get": {
+        "operationId": "read_projects_json",
+        "summary": "Read projects.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/credentials.json": {
+      "get": {
+        "operationId": "read_credentials_json",
+        "summary": "Read credentials.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence.json": {
+      "get": {
+        "operationId": "read_evidence_json",
+        "summary": "Read evidence.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/arguments.json": {
+      "get": {
+        "operationId": "read_arguments_json",
+        "summary": "Read arguments.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/arguments.md": {
+      "get": {
+        "operationId": "read_arguments_md",
+        "summary": "Read arguments.md",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/argument-dependency-report.json": {
+      "get": {
+        "operationId": "read_argument_dependency_report_json",
+        "summary": "Read argument-dependency-report.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "read_llms_txt",
+        "summary": "Read llms.txt",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "read_llms_full_txt",
+        "summary": "Read llms-full.txt",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "operationId": "read_openapi_json",
+        "summary": "Read openapi.json",
+        "responses": {
+          "200": {
+            "description": "Public portfolio resource. Portfolio-reported claims are not independently verified.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": {
+        "operationId": "portfolioReadOnlyMcp",
+        "summary": "Use the public read-only MCP retrieval tool",
+        "description": "Streamable HTTP JSON-RPC endpoint. Send initialize, then tools/list, then tools/call with read_portfolio_knowledge. This endpoint exposes retrieval only.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "jsonrpc",
+                  "method"
+                ],
+                "properties": {
+                  "jsonrpc": {
+                    "const": "2.0"
+                  },
+                  "id": {
+                    "oneOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ]
+                  },
+                  "method": {
+                    "enum": [
+                      "initialize",
+                      "ping",
+                      "tools/list",
+                      "tools/call"
+                    ]
+                  },
+                  "params": {
+                    "type": "object",
+                    "additionalProperties": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC or MCP response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "Accepted notification with no response body"
+          },
+          "400": {
+            "description": "Invalid JSON-RPC request"
+          },
+          "405": {
+            "description": "Method not allowed; use POST"
+          }
+        }
+      }
+    }
+  },
+  "x-mcp-server": {
+    "url": "https://portfolio-juanlemus.vercel.app/api/mcp",
+    "transport": "Streamable HTTP",
+    "supportedVersions": [
+      "2026-07-28",
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26"
+    ],
+    "authentication": "none for read-only retrieval",
+    "readOnly": true,
+    "tools": [
+      "read_portfolio_knowledge"
+    ]
+  }
+}
