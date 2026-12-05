@@ -179,4 +179,3 @@ Android SDK Platform Tools | Google Developer Program | https://me.developers.go
 Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
 I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
 Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
-

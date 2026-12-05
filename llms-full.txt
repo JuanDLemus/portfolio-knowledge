@@ -1,5 +1,5 @@
 # Full public portfolio knowledge
-Retrieved from https://portfolio-juanlemus.vercel.app/api/portfolio at 2026-12-05T18:13:46.417Z.
+Retrieved from https://portfolio-juanlemus.vercel.app/api/portfolio at 2026-12-05T18:57:53.727Z.
 Portfolio-reported information unless an evidence record says otherwise. Arguments marked requires_review should be checked before use.
 
 ## Profile
@@ -235,71 +235,71 @@ Get Certified Edition 1 notification | Google Developer Program | https://me.dev
 ### MESBOT: Autonomous Educational Robotics Platform
 ID: proj-mesbot
 Year: 2026 · Status: active · Type: robotics
-EN: Flagship research project at CAPSAB Automation & Control Lab. Engineered an educational autonomous mobile robot from ground up using custom microcontrollers. Features self-hosted Wi-Fi access point and local web server streaming real-time bidirectional telemetry over WebSockets directly to browser dashboards with zero external internet dependencies.
-ES: Proyecto insignia de investigación en el Laboratorio CAPSAB. Plataforma robótica autónoma desarrollada con microcontroladores dedicados, punto de acceso Wi-Fi propio y servidor web local con WebSockets bidireccionales en tiempo real sin requerir internet.
+EN: Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)
+ES: Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-mesbot
 
 ### ICOS: Bioacoustic Microalgae Photobioreactor
 ID: proj-icos
 Year: 2026 · Status: active · Type: research
-EN: CAPSAB research paper in preparation. Designed an acoustic frequency excitation and fluid transduction system for optimizing microalgae growth. Features underwater hydrophones for sound capture and high-output surface vibration exciters for fluid acoustic stimulation, integrated with precision sensor logging.
-ES: Investigación en CAPSAB en preparación para publicación. Sistema de transducción e inducción acústica para optimizar el crecimiento de microalgas mediante hidrófonos sumergibles y excitadores mecánicos de superficie.
+EN: Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)
+ES: Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-icos
 
 ### Clinical ICU Predictive Modeling with Deep Learning & Transformers
 ID: proj-lisbon-ai
 Year: 2026 · Status: completed · Type: software
-EN: Interdisciplinary medical AI research co-authored with medical doctor sister. Trained deep learning and transformer architectures on massive real-world intensive care datasets (MIMIC-IV and eICU-CRD) to predict critical ICU clinical risk, deterioration, and mortality. Presented at an international biomedical congress in Lisbon, Portugal; research paper submitted for peer-reviewed publication.
-ES: Investigación interdisciplinaria de IA médica en coautoría con su hermana médica. Modelos de deep learning y transformers entrenados con las cohortes clínicas MIMIC-IV y eICU-CRD para predicción de riesgo y mortalidad en UCI. Presentado en congreso biomédico en Lisboa, Portugal.
+EN: European Society of Intensive Care Medicine Congress · Lisbon 2026
+ES: Congreso de la European Society of Intensive Care Medicine · Lisboa 2026
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-lisbon-ai
 
 ### Championship Electric Vehicle: 1st-Place Custom E-Scooter
 ID: proj-escooter-champion
 Year: 2025 · Status: completed · Type: mechanical
-EN: Won 1st Place by a wide margin in the Universidad de La Sabana EV Grand Prix. Designed and welded custom structural steel and aluminum chassis with 3D-printed aerodynamic handlebars. Engineered an ultralow-cost (<$10) integrated cockpit docking a smartphone via NFC digital key ignition, using the phone display as a real-time Bluetooth HUD speedometer and telemetry dashboard.
-ES: Ganador absoluto del 1er Lugar en el Gran Premio de Vehículos Eléctricos de Unisabana. Chasis soldado en acero y aluminio, motor BLDC de 300W (límite 35 km/h) y cockpit con llave digital NFC y tablero velocímetro HUD en smartphone por menos de $10.
+EN: 1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)
+ES: Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-escooter-champion
 
 ### Supersonic De Laval Rocket Nozzle & Combustion Chamber
 ID: proj-rocket-nozzle
 Year: 2025 · Status: completed · Type: mechanical
-EN: Aerospace propulsion project. Derived analytical geometry of a convergent-divergent supersonic De Laval nozzle using isentropic compressible gas dynamics and chamber pressure models for solid candy propellant. Validated design through MATLAB thermodynamic state equations and supersonic expansion CFD simulations in ANSYS Fluent.
-ES: Diseño analítico de tobera supersónica De Laval y cámara de combustión para propelente sólido. Modelado termodinámico en MATLAB y validación de expansión de gases con CFD en ANSYS Fluent.
+EN: Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion
+ES: Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-rocket-nozzle
 
 ### Counter-Flow Heat Exchanger & Evaporative Cooler
 ID: proj-heat-exchanger
 Year: 2025 · Status: completed · Type: mechanical
-EN: Thermal-fluid energy system. Analytical sizing of concentric counter-flow heat exchangers using Log Mean Temperature Difference (LMTD) and Number of Transfer Units (NTU) effectiveness methods. Formulated psychrometric wet-bulb depression cooling models and validated performance on physical test benches instrumented with thermocouple arrays.
-ES: Diseño y optimización de intercambiadores de calor a contracorriente con métodos LMTD y NTU, análisis psicrométrico para enfriamiento evaporativo eficiente y validación experimental en banco de pruebas con sensores.
+EN: LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench
+ES: Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-heat-exchanger
 
 ### Shell Eco-Marathon Brazil 2025 (4th Place EV)
 ID: proj-shell-eco
 Year: 2025 · Status: completed · Type: mechanical
-EN: Achieved 4th place at Shell Eco-Marathon Americas in Brazil (2025) with the Sabana Herons EV racing team. Engineered embedded microcontrollers, electrical safety interlocks, motor controller calibration, and precision CNC components.
-ES: 4to puesto en Shell Eco-Marathon Brasil 2025 con Sabana Herons. Responsable de integración de microcontroladores, acople eléctrico, calibración de telemetría y manufactura CNC.
+EN: Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC
+ES: Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-shell-eco
 
 ### Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA
 ID: proj-ur5-scada
 Year: 2025 · Status: completed · Type: automation
-EN: Programmed and deployed automated industrial work cells featuring a Universal Robots UR5 6-DOF manipulator executing precision pick-and-place and 2D vector trajectory drawing. Integrated with Siemens S7-300 / S7-1200 PLCs programmed in LAD/FBD/Structured Text and WinCC SCADA interfaces.
-ES: Celda industrial con brazo robótico UR5 para manipulación y dibujo vectorial 2D, controlada mediante PLCs Siemens S7 en TIA Portal (LAD/FBD/ST) e interfaz SCADA WinCC.
+EN: Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA
+ES: Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-ur5-scada
 
 ### AIoT Autonomous Closed-Loop Greenhouse & Digital Twin
 ID: proj-greenhouse-iot
 Year: 2024 · Status: active · Type: iot
-EN: Autonomous precision agriculture system featuring long-range LoRa P2P and Meshtastic wireless telemetry nodes (soil NPK, humidity, temperature, CO2). Closed-loop actuation controls misting, fans, and irrigation, synchronized with a real-time 3D digital twin and an agricultural LLM Chatbot with RAG.
-ES: Sistema de agricultura de precisión con red de sensores LoRa/Meshtastic, control en lazo cerrado de actuadores, gemelo digital 3D interactivo y asistente agronómico con LLM y RAG.
+EN: LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant
+ES: Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-greenhouse-iot
 
 ### AAC Assistive Communication Platform & AIDUA Policy
 ID: proj-aac-aidua
 Year: 2024 · Status: completed · Type: software
-EN: Engineered an Augmentative and Alternative Communication (AAC) platform in React/TypeScript for individuals with speech and motor impairments. Featured alongside active AIDUA membership contributing to national Colombian NTC universal accessibility standards.
-ES: Plataforma de comunicación aumentativa y alternativa (AAC) en React/TypeScript para personas con dificultades de habla y movilidad, desarrollada junto a la participación en AIDUA en la formulación de normas técnicas NTC.
+EN: Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement
+ES: Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia
 Evidence: https://portfolio-juanlemus.vercel.app/evidence.json#proj-aac-aidua
 
 ## Credentials
@@ -650,7 +650,7 @@ Sources: https://portfolio-juanlemus.vercel.app/#projects | https://portfolio-ju
 ## Arguments
 # Professional argument library
 
-Snapshot retrieved from the live public portfolio API: 2026-12-05T18:13:46.417Z.
+Snapshot retrieved from the live public portfolio API: 2026-12-05T18:57:53.727Z.
 Claims are portfolio-reported unless an evidence record states otherwise. Respect each argument’s limitations and applicability conditions.
 
 ## A01 — Professional contact
