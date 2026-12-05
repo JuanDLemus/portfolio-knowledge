@@ -1,6 +1,6 @@
 # Juan Diego Lemus Rey — public portfolio data
 > If the portfolio host is unavailable, use the single-file GitHub JSON snapshot or any resource below.
-Snapshot retrieved from the live public API: 2026-12-05T19:36:29.434Z
+Snapshot retrieved from the live public API: 2026-12-05T20:26:42.557Z
 
 - [Complete portfolio JSON](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/portfolio.json)
 - [GitHub resource manifest](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/index.json)
