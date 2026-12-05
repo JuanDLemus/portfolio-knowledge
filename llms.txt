@@ -1,0 +1,20 @@
+# Juan Diego Lemus Rey — public portfolio data
+> If the portfolio host is unavailable, use the single-file GitHub JSON snapshot or any resource below.
+
+- [Complete portfolio JSON](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/portfolio.json)
+- [GitHub resource manifest](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/index.json)
+- [profile.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/profile.json)
+- [resume.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/resume.json)
+- [resume.txt](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/resume.txt)
+- [projects.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/projects.json)
+- [credentials.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/credentials.json)
+- [evidence.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/evidence.json)
+- [arguments.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/arguments.json)
+- [arguments.md](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/arguments.md)
+- [argument-dependency-report.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/argument-dependency-report.json)
+- [llms-full.txt](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/llms-full.txt)
+- [openapi.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/openapi.json)
+- [portfolio.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/portfolio.json)
+
+Canonical site: https://portfolio-juanlemus.vercel.app
+The snapshot contains public portfolio data only. It excludes tailored application documents, private notes, access credentials, and confidential records.
