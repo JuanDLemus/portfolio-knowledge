@@ -1,0 +1,192 @@
+{
+  "profile": {
+    "name": "Juan Diego Lemus Rey",
+    "title": {
+      "en": "Mechanical & Computer Engineering Student",
+      "es": "Estudiante de Ingeniería Mecánica e Informática"
+    },
+    "location": "Chía, Cundinamarca, Colombia",
+    "url": "https://portfolio-juanlemus.vercel.app/professional-profile",
+    "sameAs": [
+      "https://linkedin.com/in/juan-diego-lemus-rey-1b3874228",
+      "https://github.com/JuanDLemus"
+    ],
+    "skills": [
+      "Python",
+      "C / C++",
+      "Autodesk Fusion 360 / CAD",
+      "Siemens S7 & Festo PLCs (LAD/FBD/ST)",
+      "ESP32 / ARM / AVR Microcontrollers",
+      "Industrial Protocols (CAN, SPI, I2C, RS-485, LoRa)",
+      "MATLAB & Simulink",
+      "ANSYS Fluent CFD & Thermal",
+      "Altair Inspire (Motion & Topology)",
+      "KiCad & Custom PCB Prototyping",
+      "Universal Robots UR5 & Industrial Cells",
+      "WinCC SCADA & Digital Twins",
+      "CNC Machining, Lathe & MIG/TIG Welding",
+      "React / TypeScript / Node.js",
+      "Edge AI / TinyML & ICU Transformers",
+      "Firebase & Google Cloud DevOps",
+      "Spanish (Native)",
+      "English (C1 Fluent / IB Bilingual)",
+      "German (A2 Technical)"
+    ]
+  },
+  "education": [
+    {
+      "id": "edu-mec",
+      "degree": "B.Sc. Mechanical Engineering",
+      "degree_es": "Pregrado en Ingeniería Mecánica",
+      "institution": "Universidad de La Sabana",
+      "year_start": 2021,
+      "year_end": 2027,
+      "description_en": "Emphasis in Industrial Robotics.",
+      "description_es": "Énfasis en Robótica Industrial.",
+      "completion": "expected"
+    },
+    {
+      "id": "edu-inf",
+      "degree": "B.Sc. Computer Systems Engineering",
+      "degree_es": "Pregrado en Ingeniería Informática",
+      "institution": "Universidad de La Sabana",
+      "year_start": 2021,
+      "year_end": 2027,
+      "description_en": "Emphasis in Internet of Things (IoT), with an interest in AIoT.",
+      "description_es": "Énfasis en Internet de las Cosas (IoT), con interés en AIoT.",
+      "completion": "expected"
+    },
+    {
+      "id": "edu-school-high",
+      "degree": "Bilingual High School (Cambridge + IB)",
+      "degree_es": "Bachillerato bilingüe (Cambridge + IB)",
+      "institution": "Neil Armstrong School",
+      "year_start": 2017,
+      "year_end": 2020,
+      "description_en": "Bilingual studies through the Cambridge and International Baccalaureate programs.",
+      "description_es": "Formación bilingüe en los programas Cambridge e International Baccalaureate."
+    },
+    {
+      "id": "edu-german",
+      "degree": "German language courses",
+      "degree_es": "Cursos de alemán",
+      "institution": "Universidad Santo Tomás, Villavicencio",
+      "year_start": 2017,
+      "year_end": 2020,
+      "description_en": "German courses taken alongside high school.",
+      "description_es": "Cursos de alemán que tomé mientras estudiaba bachillerato."
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-capsab",
+      "role_en": "Research Assistant",
+      "role_es": "Asistente de Investigación",
+      "company": "Universidad de La Sabana - Automation & Control Lab (CAPSAB)",
+      "type": "internship",
+      "year_start": 2025,
+      "year_end": "",
+      "current": true,
+      "start_date": "2025-10-06",
+      "start_date_precision": "month",
+      "date_day_rule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "description_en": "",
+      "description_es": ""
+    },
+    {
+      "id": "exp-fullstack",
+      "role_en": "Full-Stack Software Engineer",
+      "role_es": "Ingeniero de Software Full-Stack",
+      "company": "Loke GmbH & Private Engineering Clients",
+      "type": "contract",
+      "year_start": 2022,
+      "year_end": "",
+      "current": true,
+      "start_date": "2022-01-03",
+      "start_date_precision": "month",
+      "date_day_rule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "description_en": "",
+      "description_es": ""
+    },
+    {
+      "id": "exp-mfg",
+      "role_en": "Industrial Manufacturing & Machining Intern",
+      "role_es": "Pasante de Manufactura y Maquinado Industrial",
+      "company": "Hermanos Tecnipalma Ingeniería SAS",
+      "type": "internship",
+      "year_start": 2021,
+      "year_end": 2024,
+      "current": false,
+      "start_date": "2021-05-03",
+      "end_date": "2024-12-02",
+      "start_date_precision": "month",
+      "end_date_precision": "month",
+      "date_day_rule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "description_en": "",
+      "description_es": ""
+    },
+    {
+      "id": "exp-monitor",
+      "role_en": "Electronics Laboratory Monitor",
+      "role_es": "Monitor de Laboratorio de Electrónica",
+      "company": "Universidad de La Sabana",
+      "type": "academic",
+      "year_start": 2024,
+      "year_end": 2025,
+      "current": false,
+      "start_date": "2024-07-02",
+      "end_date": "2025-06-03",
+      "start_date_precision": "month",
+      "end_date_precision": "month",
+      "date_day_rule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "description_en": "",
+      "description_es": ""
+    }
+  ],
+  "activities": [
+    {
+      "id": "exp-ieee-aess",
+      "category": "student-leadership",
+      "role_en": "Chair & Co-President",
+      "role_es": "Presidente del capítulo",
+      "company": "IEEE Aerospace and Electronic Systems Society (AESS) Chapter",
+      "type": "leadership",
+      "year_start": 2024,
+      "year_end": "",
+      "current": true,
+      "description_en": "",
+      "description_es": ""
+    },
+    {
+      "id": "exp-nrg",
+      "category": "school-robotics-team",
+      "role_en": "School Robotics Team Member — NRG / SKYLAB",
+      "role_es": "Integrante del equipo escolar de robótica — NRG / SKYLAB",
+      "company": "Neil Armstrong School · FIRST LEGO League Colombia",
+      "type": "extracurricular",
+      "year_start": 2014,
+      "year_end": 2019,
+      "current": false,
+      "description_en": "Member of Neil Armstrong School Robotics Group (NRG) / SKYLAB, which competed internationally through FIRST LEGO League Colombia.",
+      "description_es": "Integré Neil Armstrong School Robotics Group (NRG) / SKYLAB, equipo que compitió a nivel internacional en FIRST LEGO League Colombia."
+    },
+    {
+      "id": "exp-teach",
+      "category": "community-service",
+      "role_en": "Volunteer English Teacher",
+      "role_es": "Profesor Voluntario de Inglés",
+      "company": "I.E. Puente Amarillo",
+      "type": "volunteer",
+      "year_start": 2018,
+      "year_end": 2019,
+      "current": false,
+      "start_date": "2018-04-02",
+      "end_date": "2019-11-05",
+      "start_date_precision": "month",
+      "end_date_precision": "month",
+      "date_day_rule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "description_en": "",
+      "description_es": ""
+    }
+  ]
+}
