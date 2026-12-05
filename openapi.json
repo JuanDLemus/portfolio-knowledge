@@ -33,7 +33,7 @@
     "/api/portfolio": {
       "get": {
         "operationId": "readPortfolio",
-        "summary": "Read profile, evidence, credentials, and all 50 arguments",
+        "summary": "Read the résumé model, projects, evidence, credentials, and all 50 arguments",
         "responses": {
           "200": {
             "description": "Public portfolio data",
@@ -44,6 +44,8 @@
                   "required": [
                     "name",
                     "profile",
+                    "resume",
+                    "projects",
                     "evidence",
                     "arguments",
                     "credentials"
@@ -54,6 +56,24 @@
                     },
                     "profile": {
                       "type": "object"
+                    },
+                    "resume": {
+                      "type": "object",
+                      "required": [
+                        "education",
+                        "experience",
+                        "activities",
+                        "projects",
+                        "skills",
+                        "languages",
+                        "credentials"
+                      ]
+                    },
+                    "projects": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
                     },
                     "evidence": {
                       "type": "array",
@@ -417,3 +437,4 @@
     ]
   }
 }
+
