@@ -1,0 +1,94 @@
+{
+  "projects": [
+    {
+      "id": "proj-mesbot",
+      "title": "MESBOT: Autonomous Educational Robotics Platform",
+      "subtitle": "Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)",
+      "subtitle_es": "Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)",
+      "year": 2026,
+      "status": "active",
+      "type": "robotics"
+    },
+    {
+      "id": "proj-icos",
+      "title": "ICOS: Bioacoustic Microalgae Photobioreactor",
+      "subtitle": "Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)",
+      "subtitle_es": "Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)",
+      "year": 2026,
+      "status": "active",
+      "type": "research"
+    },
+    {
+      "id": "proj-lisbon-ai",
+      "title": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
+      "subtitle": "European Society of Intensive Care Medicine Congress · Lisbon 2026",
+      "subtitle_es": "Congreso de la European Society of Intensive Care Medicine · Lisboa 2026",
+      "year": 2026,
+      "status": "completed",
+      "type": "software"
+    },
+    {
+      "id": "proj-escooter-champion",
+      "title": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
+      "subtitle": "1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)",
+      "subtitle_es": "Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)",
+      "year": 2025,
+      "status": "completed",
+      "type": "mechanical"
+    },
+    {
+      "id": "proj-rocket-nozzle",
+      "title": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
+      "subtitle": "Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion",
+      "subtitle_es": "Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent",
+      "year": 2025,
+      "status": "completed",
+      "type": "mechanical"
+    },
+    {
+      "id": "proj-heat-exchanger",
+      "title": "Counter-Flow Heat Exchanger & Evaporative Cooler",
+      "subtitle": "LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench",
+      "subtitle_es": "Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas",
+      "year": 2025,
+      "status": "completed",
+      "type": "mechanical"
+    },
+    {
+      "id": "proj-shell-eco",
+      "title": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
+      "subtitle": "Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC",
+      "subtitle_es": "Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC",
+      "year": 2025,
+      "status": "completed",
+      "type": "mechanical"
+    },
+    {
+      "id": "proj-ur5-scada",
+      "title": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
+      "subtitle": "Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA",
+      "subtitle_es": "Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC",
+      "year": 2025,
+      "status": "completed",
+      "type": "automation"
+    },
+    {
+      "id": "proj-greenhouse-iot",
+      "title": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
+      "subtitle": "LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant",
+      "subtitle_es": "Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG",
+      "year": 2024,
+      "status": "active",
+      "type": "iot"
+    },
+    {
+      "id": "proj-aac-aidua",
+      "title": "AAC Assistive Communication Platform & AIDUA Policy",
+      "subtitle": "Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement",
+      "subtitle_es": "Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia",
+      "year": 2024,
+      "status": "completed",
+      "type": "software"
+    }
+  ]
+}
