@@ -4,6 +4,14 @@
     "en": "Mechanical & Computer Engineering Student",
     "es": "Estudiante de Ingeniería Mecánica e Informática"
   },
+  "summary": {
+    "en": "Mechanical and Computer Engineering student with experience developing technology for real-world use, from AI-enabled IoT automation to digital systems for health, mobility and inclusive education.",
+    "es": "Estudiante de Ingeniería Mecánica e Informática con experiencia en el desarrollo de soluciones tecnológicas reales: desde automatización IoT con IA hasta sistemas digitales para salud, movilidad y educación inclusiva."
+  },
+  "tagline": {
+    "en": "Automation · Embedded Systems · Industrial AI · R&D",
+    "es": "Automatización · Sistemas Embebidos · IA Industrial · I+D"
+  },
   "location": "Chía, Cundinamarca, Colombia",
   "url": "https://portfolio-juanlemus.vercel.app/professional-profile",
   "sameAs": [
@@ -33,3 +41,4 @@
   ],
   "sourceUpdatedAt": "2026-12-05T15:29:39.035276Z"
 }
+
