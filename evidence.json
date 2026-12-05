@@ -1,0 +1,632 @@
+{
+  "evidence": [
+    {
+      "id": "edu-mec",
+      "collection": "education",
+      "contentHash": "74325bde2ada081aef4bab7cf9a3cae67776d1fc7d49dbd5de77022c953694f9",
+      "title": "B.Sc. Mechanical Engineering",
+      "titleEs": "Pregrado en Ingeniería Mecánica",
+      "organization": "Universidad de La Sabana",
+      "startYear": 2021,
+      "endYear": 2027,
+      "completion": "expected",
+      "details": {
+        "en": "Emphasis in Industrial Robotics.",
+        "es": "Énfasis en Robótica Industrial."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#education"
+      ]
+    },
+    {
+      "id": "edu-inf",
+      "collection": "education",
+      "contentHash": "c8e7a3b5647b1cf0832e655606ce0476eb65b6c96910c2cab375b38ed140774f",
+      "title": "B.Sc. Computer Systems Engineering",
+      "titleEs": "Pregrado en Ingeniería Informática",
+      "organization": "Universidad de La Sabana",
+      "startYear": 2021,
+      "endYear": 2027,
+      "completion": "expected",
+      "details": {
+        "en": "Emphasis in Internet of Things (IoT), with an interest in AIoT.",
+        "es": "Énfasis en Internet de las Cosas (IoT), con interés en AIoT."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#education"
+      ]
+    },
+    {
+      "id": "edu-school-high",
+      "collection": "education",
+      "contentHash": "f92acd519479a61774f801423656b42d2756a1c2286d42d7130f2367971dec26",
+      "title": "Bilingual High School (Cambridge + IB)",
+      "titleEs": "Bachillerato bilingüe (Cambridge + IB)",
+      "organization": "Neil Armstrong School",
+      "startYear": 2017,
+      "endYear": 2020,
+      "details": {
+        "en": "Bilingual studies through the Cambridge and International Baccalaureate programs.",
+        "es": "Formación bilingüe en los programas Cambridge e International Baccalaureate."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#education"
+      ]
+    },
+    {
+      "id": "edu-german",
+      "collection": "education",
+      "contentHash": "77e9674071b40cdac88b52bf98d7479d715d43a50bc34e736708cd3e3f2724c4",
+      "title": "German language courses",
+      "titleEs": "Cursos de alemán",
+      "organization": "Universidad Santo Tomás, Villavicencio",
+      "startYear": 2017,
+      "endYear": 2020,
+      "details": {
+        "en": "German courses taken alongside high school.",
+        "es": "Cursos de alemán que tomé mientras estudiaba bachillerato."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#education"
+      ]
+    },
+    {
+      "id": "exp-capsab",
+      "collection": "experience",
+      "contentHash": "f72d2057fa983aa800badc23cd2b59ce1f7130bccf537dd878435701b8b619bb",
+      "title": "Research Assistant",
+      "titleEs": "Asistente de Investigación",
+      "organization": "Universidad de La Sabana - Automation & Control Lab (CAPSAB)",
+      "startYear": 2025,
+      "startDate": "2025-10-06",
+      "datePrecision": "month",
+      "dateDayRule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "engagementType": "internship",
+      "current": true,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#experience"
+      ]
+    },
+    {
+      "id": "exp-fullstack",
+      "collection": "experience",
+      "contentHash": "1345e7a9478d21c1b3d2f4385ec4ba345da24b59f5b27872ac7330b4947f33d6",
+      "title": "Full-Stack Software Engineer",
+      "titleEs": "Ingeniero de Software Full-Stack",
+      "organization": "Loke GmbH & Private Engineering Clients",
+      "startYear": 2022,
+      "startDate": "2022-01-03",
+      "datePrecision": "month",
+      "dateDayRule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "engagementType": "contract",
+      "current": true,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#experience"
+      ]
+    },
+    {
+      "id": "exp-mfg",
+      "collection": "experience",
+      "contentHash": "84c496a8e1736fd137c639be6b7c1997f7655eb330d517c66f7d877190b02e24",
+      "title": "Industrial Manufacturing & Machining Intern",
+      "titleEs": "Pasante de Manufactura y Maquinado Industrial",
+      "organization": "Hermanos Tecnipalma Ingeniería SAS",
+      "startYear": 2021,
+      "endYear": 2024,
+      "startDate": "2021-05-03",
+      "endDate": "2024-12-02",
+      "datePrecision": "month",
+      "endDatePrecision": "month",
+      "dateDayRule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "engagementType": "internship",
+      "current": false,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#experience"
+      ]
+    },
+    {
+      "id": "exp-monitor",
+      "collection": "experience",
+      "contentHash": "3051b818147693593201838a103a2ffb75907ddc65ddb82504dc472f7e9670fe",
+      "title": "Electronics Laboratory Monitor",
+      "titleEs": "Monitor de Laboratorio de Electrónica",
+      "organization": "Universidad de La Sabana",
+      "startYear": 2024,
+      "endYear": 2025,
+      "startDate": "2024-07-02",
+      "endDate": "2025-06-03",
+      "datePrecision": "month",
+      "endDatePrecision": "month",
+      "dateDayRule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "engagementType": "academic",
+      "current": false,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#experience"
+      ]
+    },
+    {
+      "id": "exp-ieee-aess",
+      "collection": "activities",
+      "contentHash": "1d3f9e22e78678be0aaf8f374e8658917e5674ee715facab8abb1d1297923424",
+      "title": "Chair & Co-President",
+      "titleEs": "Presidente del capítulo",
+      "organization": "IEEE Aerospace and Electronic Systems Society (AESS) Chapter",
+      "startYear": 2024,
+      "engagementType": "leadership",
+      "activityCategory": "student-leadership",
+      "current": true,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#leadership-community"
+      ]
+    },
+    {
+      "id": "exp-nrg",
+      "collection": "activities",
+      "contentHash": "94900896dc50b4018c55c6575c47a7b948b206a99dd7bd891642a625f6e3e15d",
+      "title": "School Robotics Team Member — NRG / SKYLAB",
+      "titleEs": "Integrante del equipo escolar de robótica — NRG / SKYLAB",
+      "organization": "Neil Armstrong School · FIRST LEGO League Colombia",
+      "startYear": 2014,
+      "endYear": 2019,
+      "engagementType": "extracurricular",
+      "activityCategory": "school-robotics-team",
+      "current": false,
+      "details": {
+        "en": "Member of Neil Armstrong School Robotics Group (NRG) / SKYLAB, which competed internationally through FIRST LEGO League Colombia.",
+        "es": "Integré Neil Armstrong School Robotics Group (NRG) / SKYLAB, equipo que compitió a nivel internacional en FIRST LEGO League Colombia."
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#leadership-community"
+      ]
+    },
+    {
+      "id": "exp-teach",
+      "collection": "activities",
+      "contentHash": "39458affa1dbb5e5878eb141b66d6492fd0cf91716064be3bf8c6bf503c4d811",
+      "title": "Volunteer English Teacher",
+      "titleEs": "Profesor Voluntario de Inglés",
+      "organization": "I.E. Puente Amarillo",
+      "startYear": 2018,
+      "endYear": 2019,
+      "startDate": "2018-04-02",
+      "endDate": "2019-11-05",
+      "datePrecision": "month",
+      "endDatePrecision": "month",
+      "dateDayRule": "First Monday of the source month; first Tuesday when that Monday is a Colombian public holiday.",
+      "engagementType": "volunteer",
+      "activityCategory": "community-service",
+      "current": false,
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#leadership-community"
+      ]
+    },
+    {
+      "id": "proj-mesbot",
+      "collection": "projects",
+      "contentHash": "c23a58a5c5ed947eb349be0a3b5f79cf27c169613eb1bcb5f57694179b1dcd57",
+      "title": "MESBOT: Autonomous Educational Robotics Platform",
+      "titleEs": "MESBOT: Autonomous Educational Robotics Platform",
+      "engagementType": "robotics",
+      "year": 2026,
+      "projectStatus": "active",
+      "details": {
+        "en": "Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)",
+        "es": "Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-icos",
+      "collection": "projects",
+      "contentHash": "f6a2196bd40a8b5db20ac01f4b6fd2c65d75d639af1bed5985f6dc7e6a9a58d9",
+      "title": "ICOS: Bioacoustic Microalgae Photobioreactor",
+      "titleEs": "ICOS: Bioacoustic Microalgae Photobioreactor",
+      "engagementType": "research",
+      "year": 2026,
+      "projectStatus": "active",
+      "details": {
+        "en": "Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)",
+        "es": "Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-lisbon-ai",
+      "collection": "projects",
+      "contentHash": "dcf998faf27706aa02a4e4cf29828dc19e2fe3b443ab28e444b3a93e003a47de",
+      "title": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
+      "titleEs": "Clinical ICU Predictive Modeling with Deep Learning & Transformers",
+      "engagementType": "software",
+      "year": 2026,
+      "projectStatus": "completed",
+      "details": {
+        "en": "European Society of Intensive Care Medicine Congress · Lisbon 2026",
+        "es": "Congreso de la European Society of Intensive Care Medicine · Lisboa 2026"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-escooter-champion",
+      "collection": "projects",
+      "contentHash": "b7ddbfa4eb489eba4cb32689c410a019d996ca39eaca7c7e6649dc98dff673a9",
+      "title": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
+      "titleEs": "Championship Electric Vehicle: 1st-Place Custom E-Scooter",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)",
+        "es": "Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-rocket-nozzle",
+      "collection": "projects",
+      "contentHash": "0abaa558f0d9a00245e3af3f091ac6fb9a3aae287ba45f8995447401cb5319d4",
+      "title": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
+      "titleEs": "Supersonic De Laval Rocket Nozzle & Combustion Chamber",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion",
+        "es": "Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-heat-exchanger",
+      "collection": "projects",
+      "contentHash": "2d7bdba821bb41bf73de6cfe273a5012ef9e31eb6eccdaf3c573788ffbbf00a6",
+      "title": "Counter-Flow Heat Exchanger & Evaporative Cooler",
+      "titleEs": "Counter-Flow Heat Exchanger & Evaporative Cooler",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench",
+        "es": "Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-shell-eco",
+      "collection": "projects",
+      "contentHash": "ff3131fe8ad8a66a2a3bf82170f34214e78a4a6a92885936df7d2fd2485466ec",
+      "title": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
+      "titleEs": "Shell Eco-Marathon Brazil 2025 (4th Place EV)",
+      "engagementType": "mechanical",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC",
+        "es": "Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-ur5-scada",
+      "collection": "projects",
+      "contentHash": "038acce4b8d9ccf74ffc0a0577e352bda3c03284830fbec576eda5979e2a442c",
+      "title": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
+      "titleEs": "Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA",
+      "engagementType": "automation",
+      "year": 2025,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA",
+        "es": "Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-greenhouse-iot",
+      "collection": "projects",
+      "contentHash": "48d0a0fbd794fe0a606d9df5e3704b4fe92a4f1d4792aeae013560987017b51a",
+      "title": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
+      "titleEs": "AIoT Autonomous Closed-Loop Greenhouse & Digital Twin",
+      "engagementType": "iot",
+      "year": 2024,
+      "projectStatus": "active",
+      "details": {
+        "en": "LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant",
+        "es": "Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "proj-aac-aidua",
+      "collection": "projects",
+      "contentHash": "60b341f9e6c0ee109be3e1dc7334a3ea4d1cf38b1ece3a1eec734381a78eafe9",
+      "title": "AAC Assistive Communication Platform & AIDUA Policy",
+      "titleEs": "AAC Assistive Communication Platform & AIDUA Policy",
+      "engagementType": "software",
+      "year": 2024,
+      "projectStatus": "completed",
+      "details": {
+        "en": "Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement",
+        "es": "Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia"
+      },
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#projects"
+      ]
+    },
+    {
+      "id": "cert-claude-code",
+      "collection": "certifications",
+      "contentHash": "e136542c0d14e141c63b4f3a6a8bbc93d99d3e54b5b3322e566a402781d80ee6",
+      "title": "Claude Code in action",
+      "titleEs": "Claude Code in action",
+      "organization": "Claude Academy",
+      "issueDate": "2026-11-17T21:56:05.590Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://academy.claude.com/verify/8b3e0b44e8b72484b15e7e2b3bfd28fd"
+      ]
+    },
+    {
+      "id": "cert-mcp-advanced",
+      "collection": "certifications",
+      "contentHash": "bfbb6bf44b09c26bcbac91cda680d50f6198216bdaa66e558fd01cb240514fd3",
+      "title": "Model Context Protocol: Advanced topics",
+      "titleEs": "Model Context Protocol: Advanced topics",
+      "organization": "Claude Academy",
+      "issueDate": "2026-11-17T22:07:00.179Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://academy.claude.com/verify/ed59fa8fe31bea18b8226e676a47c1b7"
+      ]
+    },
+    {
+      "id": "cert-mcp-intro",
+      "collection": "certifications",
+      "contentHash": "e30a63e1aa184522bd42187bf5e71e960ae4a8a17efc1aae0e8d00cd261c9035",
+      "title": "Introduction to Model Context Protocol",
+      "titleEs": "Introduction to Model Context Protocol",
+      "organization": "Claude Academy",
+      "issueDate": "2026-11-17T22:11:17.368Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://academy.claude.com/verify/ae4dc3781842a93c9a01c793b429053d"
+      ]
+    },
+    {
+      "id": "cert-linux",
+      "collection": "certifications",
+      "contentHash": "8251da1ffb970dad2ea2dbc679d4f04d2229a539cf19fdf8181af405d6f3519b",
+      "title": "Linux Unhatched",
+      "titleEs": "Linux Unhatched",
+      "organization": "Cisco · NDG",
+      "issueDate": "2025-03-01T05:00:00.000Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://www.credly.com/badges/1fe22c39-68d3-4cc3-8e3e-5d82ed6d0bbd"
+      ]
+    },
+    {
+      "id": "cert-iot",
+      "collection": "certifications",
+      "contentHash": "3771b8abaecdcc34077ba05f8835cf15345da590a5ebfde049d407b368de6452",
+      "title": "Introduction to IoT",
+      "titleEs": "Introduction to IoT",
+      "organization": "Cisco",
+      "issueDate": "2025-02-01T05:00:00.000Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://www.credly.com/badges/3b57db69-8da6-4c16-acf4-c0eec75a6f3f/"
+      ]
+    },
+    {
+      "id": "cert-lean",
+      "collection": "certifications",
+      "contentHash": "6c2bba340d1a9febea54529cdb3c5e71a3983dc3156ebd06978806006564ff30",
+      "title": "Lean Manufacturing Foundations",
+      "titleEs": "Lean Manufacturing Foundations",
+      "organization": "Kaizen Institute Colombia",
+      "issueDate": "2024-07-01T05:00:00.000Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials"
+      ]
+    },
+    {
+      "id": "cert-net",
+      "collection": "certifications",
+      "contentHash": "074301add67ed512e38e6af30b336d69657a91aa8f09cb7837216c9a1ff75328",
+      "title": "Networking Essentials",
+      "titleEs": "Networking Essentials",
+      "organization": "Cisco",
+      "issueDate": "2023-05-01T05:00:00.000Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://www.credly.com/badges/dfea0477-cfd2-4856-a3ba-57e127e3a188"
+      ]
+    },
+    {
+      "id": "cert-pt",
+      "collection": "certifications",
+      "contentHash": "b7bf8beac5f2bb1fe89712a6b3d0fd39f3b085b108130e37caf10e624814fa22",
+      "title": "Introduction to Packet Tracer",
+      "titleEs": "Introduction to Packet Tracer",
+      "organization": "Cisco",
+      "issueDate": "2023-02-01T05:00:00.000Z",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://www.credly.com/badges/100087e0-9322-4304-83f1-57835f9f4660"
+      ]
+    },
+    {
+      "id": "badge-g01",
+      "collection": "certifications",
+      "contentHash": "48fcbe1a0f35c0bab67200a31938d9522d9d6ae51acb9524840c0ff75251b734",
+      "title": "Jetpack Compose | Build",
+      "titleEs": "Jetpack Compose | Build",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/events/io/2022/android/3-build?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g02",
+      "collection": "certifications",
+      "contentHash": "fc8eca41b6faeceb07d9c3e9863788f691b1f8609b364c68c8fe731bd8f353ec",
+      "title": "Gemini Agent Ready",
+      "titleEs": "Gemini Agent Ready",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/community/gear?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g03",
+      "collection": "certifications",
+      "contentHash": "4bae39f3ec9b790164278064ebfee607819cc1536aba44ad001a9366b206aeb3",
+      "title": "Android Studio User",
+      "titleEs": "Android Studio User",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/activity/android/install-android-studio?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g04",
+      "collection": "certifications",
+      "contentHash": "0e5e86eaa5dd3e701885dc2988fba5d33b1e2b1b4b56e33e61626123a9361540",
+      "title": "Cloud Shell in Cloud documentation",
+      "titleEs": "Cloud Shell in Cloud documentation",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/activity/cloud/activate-cloud-shell?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g05",
+      "collection": "certifications",
+      "contentHash": "0181849310548ca7a24aba75c7a34af3b0ce80279278154f5924deaabc1a360e",
+      "title": "Android SDK Platform Tools",
+      "titleEs": "Android SDK Platform Tools",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/activity/android/sdk-platform-tools?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g06",
+      "collection": "certifications",
+      "contentHash": "a2ba9ed49c1132832adf504de1e1d9962d1237aefc12d8ed748527d2ea5a9cfd",
+      "title": "Joined the Google Developer Program",
+      "titleEs": "Joined the Google Developer Program",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g07",
+      "collection": "certifications",
+      "contentHash": "9bb908c1cb9b1fc3cadbf5300f3d6998f6afe7fb5f4735929a8da6985b79aabf",
+      "title": "I/O 2024 - Registered",
+      "titleEs": "I/O 2024 - Registered",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr"
+      ]
+    },
+    {
+      "id": "badge-g08",
+      "collection": "certifications",
+      "contentHash": "2a864b68a972b0aedf1040a51cf3d1c9275b8017151f4ebc8690e218b1bf82b8",
+      "title": "Get Certified Edition 1 notification",
+      "titleEs": "Get Certified Edition 1 notification",
+      "organization": "Google Developer Program",
+      "details": {},
+      "verificationStatus": "portfolio-reported",
+      "sources": [
+        "https://portfolio-juanlemus.vercel.app/#credentials",
+        "https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr"
+      ]
+    }
+  ]
+}
