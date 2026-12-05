@@ -28,25 +28,35 @@ German courses taken alongside high school.
 
 Selected projects
 MESBOT: Autonomous Educational Robotics Platform | 2026
-Zero-cloud local WebSocket architecture with self-hosted Wi-Fi AP & real-time telemetry (Paper in prep)
+Flagship research project at CAPSAB Automation & Control Lab. Engineered an educational autonomous mobile robot from ground up using custom microcontrollers. Features self-hosted Wi-Fi access point and local web server streaming real-time bidirectional telemetry over WebSockets directly to browser dashboards with zero external internet dependencies.
+ESP32, C/C++, WebSockets, TypeScript, Fusion 360, KiCad, Kinematics
 ICOS: Bioacoustic Microalgae Photobioreactor | 2026
-Multivariable acoustic frequency stimulation using hydrophones & vibration exciters (Paper in prep)
+CAPSAB research paper in preparation. Designed an acoustic frequency excitation and fluid transduction system for optimizing microalgae growth. Features underwater hydrophones for sound capture and high-output surface vibration exciters for fluid acoustic stimulation, integrated with precision sensor logging.
+Acoustics, Hydrophones, Vibration Exciters, MATLAB, Signal Processing, C++
 Clinical ICU Predictive Modeling with Deep Learning & Transformers | 2026
-ICU risk prediction research using MIMIC-IV and eICU-CRD. Paper submitted.
+Interdisciplinary medical AI research co-authored with medical doctor sister. Trained deep learning and transformer architectures on massive real-world intensive care datasets (MIMIC-IV and eICU-CRD) to predict critical ICU clinical risk, deterioration, and mortality. Presented at an international biomedical congress in Lisbon, Portugal; research paper submitted for peer-reviewed publication.
+Python, PyTorch, Transformers, MIMIC-IV, eICU-CRD, Deep Learning, Healthcare AI
 Championship Electric Vehicle: 1st-Place Custom E-Scooter | 2025
-1st Place Champion in EV Grand Prix: Welded frame, 300W BLDC motor & NFC smartphone cockpit HUD (<$10)
+Won 1st Place by a wide margin in the Universidad de La Sabana EV Grand Prix. Designed and welded custom structural steel and aluminum chassis with 3D-printed aerodynamic handlebars. Engineered an ultralow-cost (<$10) integrated cockpit docking a smartphone via NFC digital key ignition, using the phone display as a real-time Bluetooth HUD speedometer and telemetry dashboard.
+Welding, Powertrain, NFC, BLE, React Native, Fusion 360, 3D Printing
 Supersonic De Laval Rocket Nozzle & Combustion Chamber | 2025
-Isentropic compressible flow calculations & ANSYS Fluent CFD supersonic expansion
+Aerospace propulsion project. Derived analytical geometry of a convergent-divergent supersonic De Laval nozzle using isentropic compressible gas dynamics and chamber pressure models for solid candy propellant. Validated design through MATLAB thermodynamic state equations and supersonic expansion CFD simulations in ANSYS Fluent.
+Aerospace Propulsion, Isentropic Flow, ANSYS Fluent, MATLAB, Thermodynamics
 Counter-Flow Heat Exchanger & Evaporative Cooler | 2025
-LMTD & NTU thermal modeling, psychrometric optimization & thermocouple test bench
+Thermal-fluid energy system. Analytical sizing of concentric counter-flow heat exchangers using Log Mean Temperature Difference (LMTD) and Number of Transfer Units (NTU) effectiveness methods. Formulated psychrometric wet-bulb depression cooling models and validated performance on physical test benches instrumented with thermocouple arrays.
+Heat Transfer, LMTD/NTU, Psychrometrics, ANSYS, MATLAB, Thermocouple DAQ
 Shell Eco-Marathon Brazil 2025 (4th Place EV) | 2025
-Sabana Herons electric vehicle team — microcontrollers, electrical coupling & precision CNC
+Achieved 4th place at Shell Eco-Marathon Americas in Brazil (2025) with the Sabana Herons EV racing team. Engineered embedded microcontrollers, electrical safety interlocks, motor controller calibration, and precision CNC components.
+Embedded C, CAN bus, CNC Milling, Telemetry, Power Electronics, 3D Printing
 Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA | 2025
-Pick & place, 2D vector logo drawing, TIA Portal LAD/FBD/ST & WinCC SCADA
+Programmed and deployed automated industrial work cells featuring a Universal Robots UR5 6-DOF manipulator executing precision pick-and-place and 2D vector trajectory drawing. Integrated with Siemens S7-300 / S7-1200 PLCs programmed in LAD/FBD/Structured Text and WinCC SCADA interfaces.
+UR5 Industrial Robot, Siemens S7 PLCs, TIA Portal, WinCC SCADA, Kinematics
 AIoT Autonomous Closed-Loop Greenhouse & Digital Twin | 2024
-LoRaMesh telemetry, multi-sensor environmental actuators & Chatbot RAG assistant
+Autonomous precision agriculture system featuring long-range LoRa P2P and Meshtastic wireless telemetry nodes (soil NPK, humidity, temperature, CO2). Closed-loop actuation controls misting, fans, and irrigation, synchronized with a real-time 3D digital twin and an agricultural LLM Chatbot with RAG.
+LoRaWAN, ESP32, React Three Fiber, Digital Twin, RAG, Embedded C
 AAC Assistive Communication Platform & AIDUA Policy | 2024
-Universal accessibility platform in React/TSX + Colombian NTC accessibility standard involvement
+Engineered an Augmentative and Alternative Communication (AAC) platform in React/TypeScript for individuals with speech and motor impairments. Featured alongside active AIDUA membership contributing to national Colombian NTC universal accessibility standards.
+React, TypeScript, Web Speech API, NTC Standards, Universal Design
 
 Skills
 Python
@@ -118,26 +128,36 @@ Cursos de alemán | Universidad Santo Tomás, Villavicencio | 2017–2020
 Cursos de alemán que tomé mientras estudiaba bachillerato.
 
 Proyectos seleccionados
-MESBOT: Autonomous Educational Robotics Platform | 2026
-Arquitectura WebSocket local sin dependencias en nube con AP Wi-Fi propio (Artículo en preparación)
-ICOS: Bioacoustic Microalgae Photobioreactor | 2026
-Estimulación por frecuencias acústicas multivariables con hidrófonos y excitadores (Artículo en prep)
-Clinical ICU Predictive Modeling with Deep Learning & Transformers | 2026
-Investigación sobre predicción de riesgo en UCI con MIMIC-IV y eICU-CRD. Artículo enviado.
-Championship Electric Vehicle: 1st-Place Custom E-Scooter | 2025
-Campeón 1er Puesto Gran Premio EV: Chasis soldado, motor BLDC 300W y cockpit NFC para smartphone (<$10)
-Supersonic De Laval Rocket Nozzle & Combustion Chamber | 2025
-Cálculo analítico de flujo isentrópico compresible y simulación CFD en ANSYS Fluent
-Counter-Flow Heat Exchanger & Evaporative Cooler | 2025
-Modelado térmico LMTD/NTU, optimización psicrométrica y banco de pruebas con termocuplas
-Shell Eco-Marathon Brazil 2025 (4th Place EV) | 2025
-Equipo Sabana Herons EV — microcontroladores, acople eléctrico y maquinado CNC
-Industrial Automation Cell: UR5 Robotics & Siemens S7 SCADA | 2025
-Pick & place, dibujo vectorial 2D con robot UR5, TIA Portal y SCADA WinCC
-AIoT Autonomous Closed-Loop Greenhouse & Digital Twin | 2024
-Telemetría LoRaMesh, actuadores ambientales en lazo cerrado y asistente Chatbot RAG
-AAC Assistive Communication Platform & AIDUA Policy | 2024
-Plataforma de accesibilidad en React/TSX y participación en normas técnicas NTC en Colombia
+MESBOT: Plataforma Robótica Móvil Educativa Autónoma | 2026
+Proyecto insignia de investigación en el Laboratorio CAPSAB. Plataforma robótica autónoma desarrollada con microcontroladores dedicados, punto de acceso Wi-Fi propio y servidor web local con WebSockets bidireccionales en tiempo real sin requerir internet.
+ESP32, C/C++, WebSockets, TypeScript, Fusion 360, KiCad, Kinematics
+ICOS: Estimulación Bioacústica en Fotobiorreactores de Microalgas | 2026
+Investigación en CAPSAB en preparación para publicación. Sistema de transducción e inducción acústica para optimizar el crecimiento de microalgas mediante hidrófonos sumergibles y excitadores mecánicos de superficie.
+Acoustics, Hydrophones, Vibration Exciters, MATLAB, Signal Processing, C++
+Modelado Predictivo de UCI con Deep Learning y Transformers | 2026
+Investigación interdisciplinaria de IA médica en coautoría con su hermana médica. Modelos de deep learning y transformers entrenados con las cohortes clínicas MIMIC-IV y eICU-CRD para predicción de riesgo y mortalidad en UCI. Presentado en congreso biomédico en Lisboa, Portugal.
+Python, PyTorch, Transformers, MIMIC-IV, eICU-CRD, Deep Learning, Healthcare AI
+Vehículo Eléctrico de Competición: Campeón 1er Puesto | 2025
+Ganador absoluto del 1er Lugar en el Gran Premio de Vehículos Eléctricos de Unisabana. Chasis soldado en acero y aluminio, motor BLDC de 300W (límite 35 km/h) y cockpit con llave digital NFC y tablero velocímetro HUD en smartphone por menos de $10.
+Welding, Powertrain, NFC, BLE, React Native, Fusion 360, 3D Printing
+Tobera Supersónica De Laval y Cámara de Combustión | 2025
+Diseño analítico de tobera supersónica De Laval y cámara de combustión para propelente sólido. Modelado termodinámico en MATLAB y validación de expansión de gases con CFD en ANSYS Fluent.
+Aerospace Propulsion, Isentropic Flow, ANSYS Fluent, MATLAB, Thermodynamics
+Intercambiador de Calor Contracorriente y Enfriador Evaporativo | 2025
+Diseño y optimización de intercambiadores de calor a contracorriente con métodos LMTD y NTU, análisis psicrométrico para enfriamiento evaporativo eficiente y validación experimental en banco de pruebas con sensores.
+Heat Transfer, LMTD/NTU, Psychrometrics, ANSYS, MATLAB, Thermocouple DAQ
+Shell Eco-Marathon Brasil 2025 (4to Puesto EV) | 2025
+4to puesto en Shell Eco-Marathon Brasil 2025 con Sabana Herons. Responsable de integración de microcontroladores, acople eléctrico, calibración de telemetría y manufactura CNC.
+Embedded C, CAN bus, CNC Milling, Telemetry, Power Electronics, 3D Printing
+Celda de Automatización: Robótica UR5 y SCADA Siemens S7 | 2025
+Celda industrial con brazo robótico UR5 para manipulación y dibujo vectorial 2D, controlada mediante PLCs Siemens S7 en TIA Portal (LAD/FBD/ST) e interfaz SCADA WinCC.
+UR5 Industrial Robot, Siemens S7 PLCs, TIA Portal, WinCC SCADA, Kinematics
+Invernadero Autónomo AIoT y Gemelo Digital con LoRa | 2024
+Sistema de agricultura de precisión con red de sensores LoRa/Meshtastic, control en lazo cerrado de actuadores, gemelo digital 3D interactivo y asistente agronómico con LLM y RAG.
+LoRaWAN, ESP32, React Three Fiber, Digital Twin, RAG, Embedded C
+Plataforma de Comunicación AAC y Normativa AIDUA | 2024
+Plataforma de comunicación aumentativa y alternativa (AAC) en React/TypeScript para personas con dificultades de habla y movilidad, desarrollada junto a la participación en AIDUA en la formulación de normas técnicas NTC.
+React, TypeScript, Web Speech API, NTC Standards, Universal Design
 
 Competencias
 Python
@@ -179,3 +199,4 @@ Android SDK Platform Tools | Google Developer Program | https://me.developers.go
 Joined the Google Developer Program | Google Developer Program | https://me.developers.google.com/badges/profile/created-profile?u=juandlemusr
 I/O 2024 - Registered | Google Developer Program | https://me.developers.google.com/badges/events/io/2024/registered?u=juandlemusr
 Get Certified Edition 1 notification | Google Developer Program | https://me.developers.google.com/badges/community/get-certified/notification-27-edition-1?u=juandlemusr
+

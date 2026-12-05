@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "name": "Juan Diego Lemus Rey",
   "canonicalWebsite": "https://portfolio-juanlemus.vercel.app",
-  "retrievedAt": "2026-12-05T18:57:53.727Z",
+  "retrievedAt": "2026-12-05T19:32:07.234Z",
   "liveSource": {
     "type": "public-firestore",
     "hash": "dbefdfecf47da91731e78f3142e2efeeda954e82565c20d0afe215f5ba307507",
-    "retrievedAt": "2026-12-05T18:57:53.726Z",
+    "retrievedAt": "2026-12-05T19:32:07.232Z",
     "documentUpdateTime": "2026-12-05T15:29:39.035276Z",
     "changedProjectIds": []
   },
@@ -7495,3 +7495,4 @@
     }
   ]
 }
+
