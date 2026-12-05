@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T16:20:32.654Z",
+  "canonicalWebsite": "https://portfolio-juanlemus.vercel.app",
+  "repository": "https://github.com/JuanDLemus/portfolio-knowledge",
+  "note": "Public portfolio snapshot. Claims are portfolio-reported unless a record identifies stronger evidence; repository commits and prior versions are public.",
+  "counts": {
+    "arguments": 50,
+    "evidence": 37,
+    "credentials": 16,
+    "projects": 10
+  },
+  "resources": {
+    "profile.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/profile.json",
+      "bytes": 1112,
+      "sha256": "308cfe3d7b1c7639a75878ad97eab8c1e5438787ca4c67b9fc34ae26e9ad97d1"
+    },
+    "resume.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/resume.json",
+      "bytes": 7102,
+      "sha256": "9a10f33893295361055f0af05505a34ff067d87ad69cccadb959f7a3957f7f56"
+    },
+    "resume.txt": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/resume.txt",
+      "bytes": 2392,
+      "sha256": "3a457cb30378b7afd785560934713b4a358177fa212c64665d6c634746cf5744"
+    },
+    "projects.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/projects.json",
+      "bytes": 4155,
+      "sha256": "ec6bd765d1ac05f50285e7be919a69bb3899932d46a54cdf0228b9ff7d7803a6"
+    },
+    "credentials.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/credentials.json",
+      "bytes": 8647,
+      "sha256": "6140826f6dd270afeeec0acec305da44cdb0c6477b9adcca96f5e0b401aea845"
+    },
+    "evidence.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/evidence.json",
+      "bytes": 25442,
+      "sha256": "b5dd28e599e8bb070aa081a501e3ddb5df906ea084f8e5e171a2a9e50aace10a"
+    },
+    "arguments.json": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/arguments.json",
+      "bytes": 552649,
+      "sha256": "12f98535c7708fa8dd5b162368abc9d010fac9ce2c583922aa3ec9bfd4ddce51"
+    },
+    "arguments.md": {
+      "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/arguments.md",
+      "bytes": 461268,
+      "sha256": "5679c0d29d86531ff9aa2214d4a88ffebd612c6db7de53ebb3e962214ea76be7"
+    }
+  }
+}
