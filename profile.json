@@ -1,0 +1,34 @@
+{
+  "name": "Juan Diego Lemus Rey",
+  "title": {
+    "en": "Mechanical & Computer Engineering Student",
+    "es": "Estudiante de Ingeniería Mecánica e Informática"
+  },
+  "location": "Chía, Cundinamarca, Colombia",
+  "url": "https://portfolio-juanlemus.vercel.app/professional-profile",
+  "sameAs": [
+    "https://linkedin.com/in/juan-diego-lemus-rey-1b3874228",
+    "https://github.com/JuanDLemus"
+  ],
+  "skills": [
+    "Python",
+    "C / C++",
+    "Autodesk Fusion 360 / CAD",
+    "Siemens S7 & Festo PLCs (LAD/FBD/ST)",
+    "ESP32 / ARM / AVR Microcontrollers",
+    "Industrial Protocols (CAN, SPI, I2C, RS-485, LoRa)",
+    "MATLAB & Simulink",
+    "ANSYS Fluent CFD & Thermal",
+    "Altair Inspire (Motion & Topology)",
+    "KiCad & Custom PCB Prototyping",
+    "Universal Robots UR5 & Industrial Cells",
+    "WinCC SCADA & Digital Twins",
+    "CNC Machining, Lathe & MIG/TIG Welding",
+    "React / TypeScript / Node.js",
+    "Edge AI / TinyML & ICU Transformers",
+    "Firebase & Google Cloud DevOps",
+    "Spanish (Native)",
+    "English (C1 Fluent / IB Bilingual)",
+    "German (A2 Technical)"
+  ]
+}
