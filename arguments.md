@@ -1,6 +1,6 @@
 # Professional argument library
 
-Snapshot retrieved from the live public portfolio API: 2026-12-05T21:12:27.816Z.
+Snapshot retrieved from the live public portfolio API: 2026-12-06T01:15:19.959Z.
 Claims are portfolio-reported unless an evidence record states otherwise. Respect each argument’s limitations and applicability conditions.
 
 ## A01 — Professional contact

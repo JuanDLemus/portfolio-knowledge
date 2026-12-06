@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:12:28.533Z",
-  "sourceHash": "3800b22378b42ebad207b99d6bee7bcc482b39b3f9858141a05ad11a441590d1",
+  "generatedAt": "2026-12-06T01:15:20.617Z",
+  "sourceHash": "3f0dc576e7ee62b9020fa2c86e0ef15cab1ae514654a1cfbe872acfb71d11b60",
   "generatorHash": "df0849bfdcbb16a340d9730bc2a8dc2c0235646fc51ff84f157325cb6681bb6e",
   "canonicalWebsite": "https://portfolio-juanlemus.vercel.app",
   "repository": "https://github.com/JuanDLemus/portfolio-knowledge",
@@ -51,17 +51,17 @@
     "arguments.md": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/arguments.md",
       "bytes": 423233,
-      "sha256": "72a9d9e5607b6820dbc34518c163bc89d71ac0a9608714d4da5d9260f044f55e"
+      "sha256": "531213f9b3b05be125c2d11f0bfed7f3728490e84e7d115c847be18852ba03d0"
     },
     "argument-dependency-report.json": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/argument-dependency-report.json",
       "bytes": 8185,
-      "sha256": "7973b2be94d43f2db6f3c2b6b51abd939a758c863253df969e59466ebe9a4db4"
+      "sha256": "e21ede2f9449e508910e1e2e80d7d20ed4b38ede94d968f8bc693b4334d36c89"
     },
     "llms-full.txt": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/llms-full.txt",
       "bytes": 470569,
-      "sha256": "fde6e52f97a5b5219513c12bca591d87ebc8243c02baf4e946321963f9cd4f1f"
+      "sha256": "f6e9e08b96355aa5406ebdf9494a39d4ba65e8c748bee533d84242e43fa1df8a"
     },
     "openapi.json": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/openapi.json",
@@ -71,12 +71,12 @@
     "portfolio.json": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/portfolio.json",
       "bytes": 653609,
-      "sha256": "a653fd838c5f3b6ccb509e006f39e817145f2f303e5fc755e46b528f315f037a"
+      "sha256": "df80a1d6e37cfdb9057f9bbfa821cd47b00c34092ab5a2e03c4015c58907c531"
     },
     "llms.txt": {
       "url": "https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/llms.txt",
       "bytes": 1926,
-      "sha256": "53a94732190e5af4aabe69ce0f7f2f7da31427a817bcce1391b756eb9d21ba4b"
+      "sha256": "970aaf338587a0c3b26bf911f185fc558a7c2d8add64a4ff38734ff103e2fae0"
     }
   }
 }

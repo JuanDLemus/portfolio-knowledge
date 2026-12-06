@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "name": "Juan Diego Lemus Rey",
   "canonicalWebsite": "https://portfolio-juanlemus.vercel.app",
-  "retrievedAt": "2026-12-05T21:12:27.816Z",
+  "retrievedAt": "2026-12-06T01:15:19.959Z",
   "liveSource": {
     "type": "public-firestore-plus-github-authoring",
     "hash": "dbefdfecf47da91731e78f3142e2efeeda954e82565c20d0afe215f5ba307507",
-    "retrievedAt": "2026-12-05T21:12:27.815Z",
+    "retrievedAt": "2026-12-06T01:15:19.957Z",
     "documentUpdateTime": "2026-12-05T15:29:39.035276Z",
     "changedProjectIds": [],
     "authoringUpdatedAt": null,

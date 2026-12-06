@@ -1,5 +1,5 @@
 # Full public portfolio knowledge
-Retrieved from https://portfolio-juanlemus.vercel.app/api/portfolio at 2026-12-05T21:12:27.816Z.
+Retrieved from https://portfolio-juanlemus.vercel.app/api/portfolio at 2026-12-06T01:15:19.959Z.
 Portfolio-reported information unless an evidence record says otherwise. Arguments marked requires_review should be checked before use.
 
 ## Profile
@@ -727,7 +727,7 @@ Sources: https://portfolio-juanlemus.vercel.app/#projects | https://portfolio-ju
 ## Arguments
 # Professional argument library
 
-Snapshot retrieved from the live public portfolio API: 2026-12-05T21:12:27.816Z.
+Snapshot retrieved from the live public portfolio API: 2026-12-06T01:15:19.959Z.
 Claims are portfolio-reported unless an evidence record states otherwise. Respect each argument’s limitations and applicability conditions.
 
 ## A01 — Professional contact

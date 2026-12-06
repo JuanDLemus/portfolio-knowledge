@@ -23,4 +23,4 @@ The records are intended for public, unauthenticated retrieval. Claims are portf
 
 This mirror contains only the public profile, résumé, projects, credentials, evidence, dependency report, OpenAPI description, and argument catalog. The single-file [portfolio.json](https://raw.githubusercontent.com/JuanDLemus/portfolio-knowledge/main/portfolio.json) is the easiest resource for direct retrieval. It excludes tailored application documents, private notes, credentials, and confidential records. Repository history is public.
 
-This snapshot was refreshed from the public read API at 2026-12-05T21:12:27.816Z. GitHub Actions refreshes the public mirror on a schedule; a newer portfolio change may appear on the canonical site before the next run.
+This snapshot was refreshed from the public read API at 2026-12-06T01:15:19.959Z. GitHub Actions refreshes the public mirror on a schedule; a newer portfolio change may appear on the canonical site before the next run.
